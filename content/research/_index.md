@@ -25,7 +25,14 @@ What mechanisms allow biological entities to coexist, be they competing species,
 
 ## Collective dynamics
 
+<div class="research-feature">
+
 How do individual decisions add up to a collective outcome? During an epidemic, people may reduce their contacts in response to increasing mortality. When many people respond this way, their actions change the course of the epidemic and, in turn, the risk that others perceive. We can also apply similar ideas to understanding collective decision making. If members of a group consult the same AI assistant, can each person become more accurate while the group makes worse decisions? We use models of social learning to ask when groups benefit from shared information and when they benefit from preserving independent judgments.
+
+<figure>
+<a href="figure_collect.jpg" title="View full-size figure"><img src="figure_collect.jpg" alt="Trajectories of mobility and daily reported deaths in U.S. states, alongside modeled trajectories of behavior and mortality."></a>
+</figure>
+</div>
 
 <details class="research-references">
 <summary>Key references</summary>
@@ -83,7 +90,14 @@ What can we learn about an epidemic when only a fraction of infections are repor
 
 ## Theory and methods for epidemic inference
 
+<div class="research-feature">
+
 We develop mathematical theory and statistical methods to understand how transmission changes across scales. At the scale of a single outbreak, we study how the timing of transmission links the speed of epidemic growth to the average number of secondary infections caused by each case. Over longer time scales, we ask why epidemics vary in size and timing from one year to the next. We are currently developing semi-mechanistic models that allow efficient estimation of transmission patterns from long-term surveillance data.
+
+<figure>
+<a href="figure_transmission.png" title="View full-size figure"><img src="figure_transmission.png" alt="Between-household serial intervals for Delta and Omicron have similar distributions, both peaking around two to three days."></a>
+</figure>
+</div>
 
 <details class="research-references">
 <summary>Key references</summary>
