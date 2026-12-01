@@ -102,7 +102,7 @@ Metcalf, C.J.E., Morris, D.H., and **Park, S.W.**, 2020. Mathematical models to 
 
 **Park, S.W.**, Champredon, D., and Dushoff, J., 2020. Inferring generation-interval distributions from contact-tracing data. *Journal of the Royal Society Interface*, 17(167): 20190719.
 
-Weitz, J.S., Beckett, S.J., Coenen, A.R., Demory, D., Dominguez-Mirazo, M., Dushoff, J., Leung, C.-Y., Li, G., Măgălie, A., **Park, S.W.**, Rodriguez-Gonzalez, R., Shivam, S., and Zhao, C.Y., 2020. Modeling shield immunity to reduce COVID-19 epidemic spread. *Nature medicine*, 26(6): 849-854.
+Weitz, J.S., Beckett, S.J., Coenen, A.R., Demory, D., Dominguez-Mirazo, M., Dushoff, J., Leung, C.-Y., Li, G., Măgălie, A., **Park, S.W.**, Rodriguez-Gonzalez, R., Shivam, S., and Zhao, C.Y., 2020. Modeling shield immunity to reduce COVID-19 epidemic spread. *Nature Medicine*, 26(6): 849-854.
 
 **Park, S.W.**, Cornforth, D.M., Dushoff J., and Weitz J.S., 2020. The time scale of asymptomatic transmission affects estimates of epidemic potential in the COVID-19 outbreak. *Epidemics*, 31: 100392.
 

@@ -1,0 +1,71 @@
+.main:has(.people-directory) {
+    --main-width: 56rem;
+}
+
+.people-directory .people-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2.5rem 2rem;
+    list-style: none;
+    margin: 0 0 3rem;
+    padding: 0;
+}
+
+.people-grid .person {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.person img {
+    width: 100%;
+    max-width: 13rem;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center 30%;
+    margin: 0 0 0.875rem;
+}
+
+.person h2 {
+    font-size: 1.2rem;
+    margin: 0 0 0.25rem;
+}
+
+.person p {
+    margin: 0;
+}
+
+.person .person-role {
+    margin-bottom: 0.375rem;
+}
+
+.person .person-contact {
+    margin-top: 0.5rem;
+    color: var(--secondary);
+    font-size: 0.9375rem;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 52rem) {
+    .people-directory .people-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 36rem) {
+    .people-directory .people-grid {
+        grid-template-columns: 1fr;
+        row-gap: 1.75rem;
+    }
+
+    .people-grid .person {
+        display: grid;
+        grid-template-columns: min(25%, 6rem) minmax(0, 1fr);
+        align-items: start;
+        gap: 1rem;
+    }
+
+    .person img {
+        margin: 0;
+    }
+}

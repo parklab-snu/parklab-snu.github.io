@@ -1,0 +1,22 @@
+{{ define "main" }}
+<div class="post-content people-directory">
+    <h1>{{ .Title }}</h1>
+    <ul class="people-grid" role="list">
+        {{ range .Params.members }}
+        <li class="person">
+            {{ with $.Resources.GetMatch .photo }}
+                {{ $portrait := .Fit "416x520 webp q85" }}
+                <img src="{{ $portrait.RelPermalink }}" width="{{ $portrait.Width }}" height="{{ $portrait.Height }}" alt="" decoding="async" loading="lazy">
+            {{ end }}
+            <div>
+                <h2>{{ .name }}</h2>
+                <p class="person-role">{{ .role }}{{ with .status }} ({{ . }}){{ end }}</p>
+                <p>{{ .affiliation }}</p>
+                <p class="person-contact">{{ .email }}{{ with .cv }} · <a href="{{ . }}">CV</a>{{ end }}</p>
+            </div>
+        </li>
+        {{ end }}
+    </ul>
+    {{ .Content }}
+</div>
+{{ end }}

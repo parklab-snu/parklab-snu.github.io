@@ -1,33 +1,96 @@
 ---
 title: "Research"
-description: "Research"
+description: "Park Lab research on coexistence theory, pathogen communities, serological and genomic epidemiology, transmission timing, and collective dynamics."
 ---
 
-# Research
+## Unifying coexistence theory
 
-## Community ecology of infectious disease pathogens
+<div class="research-feature">
 
-<img src="figure_coexistence.png" alt="" width="100%">
+What mechanisms allow biological entities to coexist, be they competing species, pathogen strains, or game strategies? In community ecology, one way to approach this question is to ask whether each competitor can increase in abundance when rare. We use this idea to study how immunity shapes competition between pathogens or how the payoffs of an evolutionary game shape competition between strategies. Our goal is to understand which mechanisms of coexistence these systems share and where the analogy breaks down.
 
-Understanding what mechanisms determine species coexistence is a fundamental aim in community ecology. Analogously, we can ask how the host immune response shape competition between related pathogens strains and facilitate their coexistence at the population level. We are interested in studying infectious disease dynamics from the perspective of community ecology, where we aim to characterize the dynamics of a pathogen community as a whole, rather than focusing on individual pathogens. These efforts will allow us to predict future emergence and re-emergence opportunities.
+<figure>
+<a href="figure_coexistence.png" title="View full-size figure"><img src="figure_coexistence.png" alt="Pathogen pairs plotted by immunological niche difference and fitness difference. The shaded regions show where mutual invasion is not possible."></a>
+</figure>
+</div>
 
-* **Park, S.W.**, Cobey, S., Metcalf, C.J.E., Levine, J.M., and Grenfell, B.T., 2024. [Predicting pathogen mutual invasibility and co-circulation](https://www.science.org/doi/abs/10.1126/science.adq0072). *Science*, 386(6718), 175-179.
+<details class="research-references">
+<summary>Key references</summary>
 
-## Understanding the relationship between climate and disease transmission
+* [Strategic coexistence theory for evolutionary games](https://doi.org/10.1073/pnas.2623502123). *PNAS* (2026).
+* [Unifying coexistence theory for ecological communities and pathogen strain competition](https://doi.org/10.64898/2026.05.27.728210). *bioRxiv* (2026).
+* [Predicting pathogen mutual invasibility and co-circulation](https://doi.org/10.1126/science.adq0072). *Science* (2025).
 
-<img src="figure_rsv.png" alt="" width="100%">
+</details>
 
-There is increasing evidence that climate factors play critical roles in determining how well diseasese transmit. In some cases, such as the RSV epidemic in Japan, interplay between climate-driven transmission and changes in population-level immunity can lead to complex outbreak patterns. We seek to understand the relationship between climate and disease transmission, and further leverage these findings to predict the dynamics of pathogen communities in future climate.
+## Collective dynamics
 
-* **Park, S.W.**, Holmdahl, I., Howerton, E., Yang, W., Baker, R.E., Vecchi, G.A., Cobey, S., Metcalf, C.J.E., Grenfell, B.T., 2025. [Interplay between climate, childhood mixing, and population-level susceptibility explains a sudden shift in RSV seasonality in Japan](https://www.medrxiv.org/content/10.1101/2025.03.02.25323095v1). *medRxiv*.
+How do individual decisions add up to a collective outcome? During an epidemic, people may reduce their contacts in response to increasing mortality. When many people respond this way, their actions change the course of the epidemic and, in turn, the risk that others perceive. We can also apply similar ideas to understanding collective decision making. If members of a group consult the same AI assistant, can each person become more accurate while the group makes worse decisions? We use models of social learning to ask when groups benefit from shared information and when they benefit from preserving independent judgments.
 
-## Integrating serological and genomic data to improve epidemic inference and prediction
+<details class="research-references">
+<summary>Key references</summary>
 
-<img src="figure_sero.png" alt="" width="100%">
+* [Predicting the long-term impact of AI assistants on collective intelligence](https://doi.org/10.64898/2026.09.29.755292). *bioRxiv* (2026).
+* [Modeling the population-level impact of a third dose of MMR vaccine on a mumps outbreak at the University of Iowa](https://www.pnas.org/doi/10.1073/pnas.2403808121). *PNAS* (2024).
+* [Awareness-driven behavior changes can shift the shape of epidemics away from peaks and toward plateaus, shoulders, and oscillations](https://doi.org/10.1073/pnas.2009911117). *PNAS* (2020).
+* [Potential Role of Social Distancing in Mitigating Spread of Coronavirus Disease, South Korea](https://stacks.cdc.gov/view/cdc/96386). *Emerging Infectious Diseases* (2020).
+* [Modeling shield immunity to reduce COVID-19 epidemic spread](https://www.nature.com/articles/s41591-020-0895-3). *Nature Medicine* (2020).
 
-Traditional pathogen surveillance systems, such as symptom-based testing, only captures a small fraction of total infections and therefore provides limited information about the underlying disease transmission. This limitation can cause large uncertainties in our inferences and predictions about epidemic dynamics. Recently, we showed that integrating even a small amount of serological data can considerably improve our ability to predict future outbreaks of Enterovirus D68. Our goal is to further extend these approaches for antigenically variable pathogens, allowing integration of both serological and genomic data to predict pathogen evolution.
+</details>
 
-* Nguyen-Tran, H.<sup>§</sup>, **Park, S.W.**<sup>§</sup>, Vogt, M.R.<sup>§</sup>, Permaul, P.<sup>§</sup>, Spaulding, A.B., Hernandez, M.L., Bohl, J.A., Godbole, S., Ruckwardt, T.J., Krug, P.W., Moss, D.L., Derrien-Colemyn, A., Chowdhury, A., Dziubla, G., Wang, L., Castro, M., Narpala, S.R., Longtine, E.R., Henry, A.R., Ngo, T.-T.B., Dzantiev, L., Sigal, G.B., Metcalf, C.J.E., Kimberlin, D.W., Dominguez, S.R., Mittelman, A., McDermott, A.B., Serebryannyy, L.A., Grenfell, B., Messacar, K., and Douek, D.C., 2025. [Dynamics of endemic virus re-emergence in children in the USA following the COVID-19 pandemic (2022–23): a prospective, multicentre, longitudinal, immunoepidemiological surveillance study](https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(25)00349-4/fulltext). *Lancet Infectious Diseases*.\
-<sup>§</sup>Contributed equally.
-* **Park, S.W.**, Messacar, K., Douek, D.C., Spaulding, A.B., Metcalf, C.J.E., and Grenfell, B. T., 2024. [Predicting the impact of COVID-19 non-pharmaceutical intervention on short-and medium-term dynamics of enterovirus D68 in the US](https://www.sciencedirect.com/science/article/pii/S1755436523000725). *Epidemics*, 46, 100736.
-* **Park, S.W.**, Pons-Salort, M., Messacar, K., Cook, C., Meyers, L., Farrar, J., Grenfell, B.T., 2021. [Epidemiological dynamics of enterovirus D68 in the United States and implications for acute flaccid myelitis](https://www.science.org/doi/10.1126/scitranslmed.abd2400). *Science Translational Medicine*, 13(584): eabd2400.
+## Pathogen communities in space and time
+
+<div class="research-feature">
+
+Human populations provide a natural laboratory for studying the many pathogens that circulate within them. Why do outbreaks of the same pathogen peak at different times across regions? Within the same region, why do some pathogens peak together while others peak weeks or months apart? These patterns are particularly interesting from a community perspective because we still have limited understanding of how the circulation of one pathogen affects the spread of another. Our goal is to understand and predict the dynamics of individual pathogens and use these insights to develop a unifying theory of pathogen community dynamics.
+
+<figure>
+<a href="figure_rsv.png" title="View full-size figure"><img src="figure_rsv.png" alt="Heatmap of relative RSV case counts across Japanese prefectures from 2013 to 2019, showing a shift in the timing of seasonal outbreaks."></a>
+</figure>
+</div>
+
+<details class="research-references">
+<summary>Key references</summary>
+
+* [Delayed introduction, transmission variation and susceptible dynamics explain spatial asynchrony during Republic of Korea’s large pertussis outbreak](https://doi.org/10.1098/rsif.2026.0205). *Journal of the Royal Society Interface* (2026).
+* [Leveraging perturbations to infer the population dynamics of human rhinovirus and interaction of influenza A virus](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014784). *PLoS Computational Biology* (2026).
+* [Susceptible host dynamics explain pathogen resilience to perturbations](https://doi.org/10.1073/pnas.2517518122). *PNAS* (2026).
+* [Interplay between climate and childhood mixing can explain a sudden shift in RSV seasonality in Japan](https://doi.org/10.1038/s41467-025-66184-y). *Nature Communications* (2025).
+* [Using COVID-19 pandemic perturbation to model RSV-hMPV interactions and potential implications under RSV interventions](https://doi.org/10.1038/s41467-025-62358-w). *Nature Communications* (2025).
+* [Predicting pathogen mutual invasibility and co-circulation](https://doi.org/10.1126/science.adq0072). *Science* (2025).
+* [Epidemiological dynamics of enterovirus D68 in the United States and implications for acute flaccid myelitis](https://www.science.org/doi/10.1126/scitranslmed.abd2400). *Science Translational Medicine* (2021).
+
+</details>
+
+## Serological and genomic epidemiology
+
+<div class="research-feature">
+
+What can we learn about an epidemic when only a fraction of infections are reported? For enterovirus D68, models that fit the same case counts can give different predictions about the next outbreak. Measuring antibodies in children helped us distinguish between those predictions. Viral genomes offer another view of transmission. During a SARS-CoV-2 outbreak among US Marine recruits, sequence data helped us distinguish separate introductions from spread within the training center. We are interested in combining different sources of evidence to study how population immunity and pathogen evolution shape future outbreaks.
+
+<figure>
+<a href="figure_sero.png" title="View full-size figure"><img src="figure_sero.png" alt="Enterovirus D68 incidence predictions based on cases alone and on cases plus serology, compared with observations held out of the model fit."></a>
+</figure>
+</div>
+
+<details class="research-references">
+<summary>Key references</summary>
+
+* [Dynamics of endemic virus re-emergence in children in the USA following the COVID-19 pandemic (2022–23)](https://pubmed.ncbi.nlm.nih.gov/40782819/). *The Lancet Infectious Diseases*  (2025).
+* [SARS-CoV-2 outbreak dynamics in an isolated US military recruit training center with rigorous prevention measures](https://doi.org/10.1097/EDE.0000000000001523). *Epidemiology* (2022).
+
+</details>
+
+## Theory and methods for epidemic inference
+
+We develop mathematical theory and statistical methods to understand how transmission changes across scales. At the scale of a single outbreak, we study how the timing of transmission links the speed of epidemic growth to the average number of secondary infections caused by each case. Over longer time scales, we ask why epidemics vary in size and timing from one year to the next. We are currently developing semi-mechanistic models that allow efficient estimation of transmission patterns from long-term surveillance data.
+
+<details class="research-references">
+<summary>Key references</summary>
+
+*  [Transmission Waiting Time: A Unifying Metric for Outbreak Controllability](https://www.medrxiv.org/content/10.1101/2025.10.18.25338292v3). medRxiv (2026).
+* [Inferring the differences in incubation-period and generation-interval distributions of the Delta and Omicron variants of SARS-CoV-2](https://doi.org/10.1073/pnas.2221887120). *PNAS* (2023).
+* [Forward-looking serial intervals correctly link epidemic growth to reproduction numbers](https://www.pnas.org/doi/abs/10.1073/pnas.2011548118). *PNAS* (2020). 
+* [Reconciling early-outbreak estimates of the basic reproductive number and its uncertainty: framework and applications to the novel coronavirus (SARS-CoV-2) outbreak](https://royalsocietypublishing.org/doi/10.1098/rsif.2020.0144). *Journal of the Royal Society Interface* (2020).
+
+</details>
