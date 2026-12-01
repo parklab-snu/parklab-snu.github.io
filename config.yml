@@ -33,9 +33,6 @@ menu:
         - name: Resources
           url: resources/
           weight: 8
-        - name: Handbook
-          url: handbook/
-          weight: 9
         
 params:
     description: "Park Lab @ Seoul National University"
@@ -63,27 +60,10 @@ params:
     profileMode:
           enabled: true
           title: Park Lab
-          subtitle: "The Park Lab at Seoul National University works at the interface of epidemiology and ecology. We utilize mathematical and statistical models to infer mechanisms driving the spread of infectious diseases and to predict future outbreaks. We also aim to link ecological theory with infectious disease dynamics to answer broader questions about population biology."
+          subtitle: "The Park Lab at Seoul National University works at the interface of infectious disease dynamics and theoretical ecology. We use mathematical models and data to study how pathogens spread, how species coexist, and how people make decisions together. We’re interested in when the same theory can help explain patterns across these systems."
           imageUrl: "picture.png"
           imageWidth: 160
           imageHeight: 160
-          buttons:
-            - name: Research
-              url: research/
-            - name: People
-              url: people/
-            - name: Papers
-              url: papers/
-            - name: News
-              url: news/
-            - name: Join us
-              url: join/
-            - name: Contact
-              url: contact/
-            - name: Resources
-              url: resources/
-            - name: Handbook
-              url: handbook/
 
     socialIcons:
         - name: Email

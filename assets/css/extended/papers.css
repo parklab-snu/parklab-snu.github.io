@@ -1,0 +1,25 @@
+.paper-search label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: var(--semibold);
+}
+
+.paper-search input {
+    width: 100%;
+    padding: 10px 12px;
+    color: var(--primary);
+    background: var(--entry);
+    border: 1px solid var(--gray);
+    border-radius: var(--radius);
+}
+
+.paper-search input:focus-visible {
+    outline: 2px solid var(--darkcolor);
+    outline-offset: 2px;
+}
+
+#paper-count:not(:empty) {
+    margin-top: 8px;
+    color: var(--secondary);
+    font-size: var(--headersize);
+}

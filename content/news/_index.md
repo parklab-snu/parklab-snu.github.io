@@ -29,6 +29,6 @@ description: "News"
 
 **2025.12** Sang Woo's paper on RSV transmission and climate is [published](https://www.nature.com/articles/s41467-025-66184-y) in Nature Communications.
 
-**2026.11** Sang Woo receives funding from Seoul National University’s G-LAMP program!
+**2025.11** Sang Woo receives funding from Seoul National University’s G-LAMP program!
 
 **2025.09** The Park Lab launched at Seoul National University.

@@ -1,6 +1,22 @@
 ---
 title: "Research"
 description: "Park Lab research on coexistence theory, pathogen communities, serological and genomic epidemiology, transmission timing, and collective dynamics."
+themeCards:
+  unifying-coexistence-theory:
+    figure: figure_coexistence.png
+    question: Can the same theory explain coexistence among species, pathogen strains, and competing strategies?
+  collective-dynamics:
+    figure: figure_collect.jpg
+    question: How do individual decisions add up to a collective outcome?
+  pathogen-communities-in-space-and-time:
+    figure: figure_rsv.png
+    question: Why do some pathogens peak together while others peak months apart?
+  serological-and-genomic-epidemiology:
+    figure: figure_sero.png
+    question: What can antibodies and viral genomes reveal about infections that go unreported?
+  theory-and-methods-for-epidemic-inference:
+    figure: figure_transmission.png
+    question: How can we infer changes in transmission over the course of an outbreak or across decades?
 ---
 
 ## Unifying coexistence theory

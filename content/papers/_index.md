@@ -5,6 +5,8 @@ description: "Papers"
 
 # Papers
 
+{{< paper-search >}}
+
 ## Preprints
 
 **Kim, J.** and **Park, S.W.**, 2026. [Predicting the long-term impact of AI assistants on collective intelligence](https://www.biorxiv.org/content/10.64898/2026.09.29.755292v1.abstract). bioRxiv.

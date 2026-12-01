@@ -1,0 +1,135 @@
+.main:has(.home-themes) .profile {
+    min-height: auto;
+    padding: clamp(1rem, 3vw, 2rem) 0 0;
+}
+
+.profile .profile_inner {
+    width: 100%;
+}
+
+.profile_inner > span {
+    align-self: stretch;
+}
+
+.home-themes {
+    margin: 1.25rem 0 2rem;
+}
+
+.home-themes h2,
+.home-archive h2 {
+    margin: 0 0 1.25rem;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.home-archive + .home-archive {
+    margin-top: 1.5rem;
+}
+
+.home-archive-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.home-archive ul {
+    list-style: none;
+}
+
+.home-archive li {
+    padding: 0.875rem 0;
+    border-top: 1px solid var(--border);
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.home-archive a {
+    color: #425579;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+.home-theme-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    list-style: none;
+}
+
+.home-theme-grid a {
+    display: block;
+    height: 100%;
+    padding: 0.875rem;
+    border: 1px solid var(--tertiary);
+    border-radius: var(--radius);
+}
+
+.home-theme-grid a:hover,
+.home-theme-grid a:focus-visible {
+    border-color: var(--darkcolor);
+    color: #425579;
+}
+
+.home-theme-grid a:focus-visible {
+    outline: 2px solid var(--darkcolor);
+    outline-offset: 3px;
+}
+
+.home-theme-grid img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: contain;
+}
+
+.home-theme-grid h3 {
+    margin: 0.875rem 0 0;
+    color: inherit;
+    font-size: 1.0625rem;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.home-theme-grid p {
+    margin: 0.375rem 0 0;
+    color: var(--secondary);
+    font-size: 0.9375rem;
+    line-height: 1.45;
+}
+
+@media (max-width: 47rem) {
+    .home-theme-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 36rem) {
+    .home-theme-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0.625rem;
+    }
+
+    .home-theme-grid a {
+        display: grid;
+        grid-template-columns: clamp(4rem, 20vw, 6rem) minmax(0, 1fr);
+        grid-template-areas: "figure title" "figure question";
+        gap: 0.25rem 0.75rem;
+        padding: 0.75rem;
+    }
+
+    .home-theme-grid img {
+        grid-area: figure;
+        align-self: center;
+        aspect-ratio: 1;
+    }
+
+    .home-theme-grid h3 {
+        grid-area: title;
+        margin: 0;
+    }
+
+    .home-theme-grid p {
+        grid-area: question;
+        margin: 0;
+    }
+}
