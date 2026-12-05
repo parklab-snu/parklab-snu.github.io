@@ -35,7 +35,7 @@ What mechanisms allow biological entities to coexist, be they competing species,
 
 * [Strategic coexistence theory for evolutionary games](https://doi.org/10.1073/pnas.2623502123). *PNAS* (2026).
 * [Unifying coexistence theory for ecological communities and pathogen strain competition](https://doi.org/10.64898/2026.05.27.728210). *bioRxiv* (2026).
-* [Predicting pathogen mutual invasibility and co-circulation](https://doi.org/10.1126/science.adq0072). *Science* (2025).
+* [Predicting pathogen mutual invasibility and co-circulation](https://doi.org/10.1126/science.adq0072). *Science* (2024).
 
 </details>
 
@@ -80,7 +80,7 @@ Human populations provide a natural laboratory for studying the many pathogens t
 * [Susceptible host dynamics explain pathogen resilience to perturbations](https://doi.org/10.1073/pnas.2517518122). *PNAS* (2026).
 * [Interplay between climate and childhood mixing can explain a sudden shift in RSV seasonality in Japan](https://doi.org/10.1038/s41467-025-66184-y). *Nature Communications* (2025).
 * [Using COVID-19 pandemic perturbation to model RSV-hMPV interactions and potential implications under RSV interventions](https://doi.org/10.1038/s41467-025-62358-w). *Nature Communications* (2025).
-* [Predicting pathogen mutual invasibility and co-circulation](https://doi.org/10.1126/science.adq0072). *Science* (2025).
+* [Predicting pathogen mutual invasibility and co-circulation](https://doi.org/10.1126/science.adq0072). *Science* (2024).
 * [Epidemiological dynamics of enterovirus D68 in the United States and implications for acute flaccid myelitis](https://www.science.org/doi/10.1126/scitranslmed.abd2400). *Science Translational Medicine* (2021).
 
 </details>
