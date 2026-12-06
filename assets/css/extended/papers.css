@@ -1,3 +1,19 @@
+.papers-heading {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    margin: 40px 0 32px;
+}
+
+.post-content .papers-heading h1 {
+    margin: 0;
+}
+
+.papers-heading a {
+    font-size: 1rem;
+}
+
 .paper-search label {
     display: block;
     margin-bottom: 6px;

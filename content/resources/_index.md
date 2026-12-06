@@ -9,16 +9,9 @@ Here are some resources for new students in the lab.
 
 ## Software
 
-1. Install [R Studio](https://posit.co/products/open-source/rstudio/?sid=1).
-2. Install [Slack](https://slack.com/intl/ko-kr/) and join the lab Slack.
-3. Make a [GitHub](https://github.com/) account & install [GitHub Desktop](https://desktop.github.com/download/).
-4. Join the lab [repo](https://github.com/parklab-snu).
-
-## R packages
-
-1. Install `deSolve` for solving ODEs
-2. Install `ggplot2` for generating figures
-3. Install `tidyr` and `dplyr` for data processing
+1. Install [Slack](https://slack.com/intl/ko-kr/) and join the lab Slack.
+2. Make a [GitHub](https://github.com/) account & install [GitHub Desktop](https://desktop.github.com/download/).
+3. Join the lab [repo](https://github.com/parklab-snu).
 
 ## Tutorials
 

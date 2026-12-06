@@ -1,0 +1,6 @@
+<section class="home-empirical" aria-labelledby="empirical-systems">
+    <h2 id="empirical-systems">Empirical systems</h2>
+    <p>Applying theory to empirical systems lets us test our predictions and helps us understand patterns in the data. These applications can also inspire new theory. The map shows some of the systems we’ve explored so far. If you work on a system where these ideas might be useful, we’d love to hear from you.</p>
+    {{- $map := resources.Get "maps/empirical-systems.html" | fingerprint }}
+    <iframe src="{{ $map.RelPermalink }}" title="Study locations and observation periods" loading="lazy"></iframe>
+</section>

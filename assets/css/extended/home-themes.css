@@ -1,28 +1,42 @@
-.main:has(.home-themes) .profile {
-    min-height: auto;
-    padding: clamp(1rem, 3vw, 2rem) 0 0;
-}
-
-.profile .profile_inner {
-    width: 100%;
-}
-
-.profile_inner > span {
-    align-self: stretch;
-}
-
 .home-themes {
     margin: 1.25rem 0 2rem;
 }
 
 .home-themes h2,
-.home-archive h2 {
+.home-archive h2,
+.home-empirical h2 {
     margin: 0 0 1.25rem;
     font-size: clamp(1.5rem, 3vw, 2rem);
 }
 
 .home-archive + .home-archive {
     margin-top: 1.5rem;
+}
+
+.home-empirical {
+    margin: 1.5rem 0;
+    container-type: inline-size;
+}
+
+.home-themes > p,
+.home-empirical p {
+    margin: 0 0 1rem;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* Match the embedded map's viewBox and the time slider below it. */
+.home-empirical iframe {
+    display: block;
+    width: 100%;
+    height: calc(36cqw + 65px);
+    border: 0;
+}
+
+@container (max-width: 560px) {
+    .home-empirical iframe {
+        height: calc(45cqw + 59px);
+    }
 }
 
 .home-archive-heading {

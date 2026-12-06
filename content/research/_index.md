@@ -1,6 +1,7 @@
 ---
 title: "Research"
 description: "Park Lab research on coexistence theory, pathogen communities, serological and genomic epidemiology, transmission timing, and collective dynamics."
+homeIntro: "The Park Lab at Seoul National University works at the interface of infectious disease dynamics and theoretical ecology. We use mathematical models and data to study how pathogens spread, how species coexist, and how people make decisions together. We’re interested in when the same theory can help explain patterns across these systems."
 themeCards:
   unifying-coexistence-theory:
     figure: figure_coexistence.png
@@ -8,15 +9,15 @@ themeCards:
   collective-dynamics:
     figure: figure_collect.jpg
     question: How do individual decisions add up to a collective outcome?
-  pathogen-communities-in-space-and-time:
+  pathogen-communities-in-time-and-space:
     figure: figure_rsv.png
-    question: Why do some pathogens peak together while others peak months apart?
+    question: Why do pathogens show different outbreak patterns across time and space?
   serological-and-genomic-epidemiology:
     figure: figure_sero.png
-    question: What can antibodies and viral genomes reveal about infections that go unreported?
+    question: How can antibodies and viral genomes help us reconstruct past outbreaks and predict future ones?
   theory-and-methods-for-epidemic-inference:
     figure: figure_transmission.png
-    question: How can we infer changes in transmission over the course of an outbreak or across decades?
+    question: How can we infer changes in transmission during a single infection and across many outbreaks?
 ---
 
 ## Unifying coexistence theory
@@ -61,11 +62,13 @@ How do individual decisions add up to a collective outcome? During an epidemic, 
 
 </details>
 
-## Pathogen communities in space and time
+<div id="pathogen-communities-in-space-and-time"></div>
+
+## Pathogen communities in time and space
 
 <div class="research-feature">
 
-Human populations provide a natural laboratory for studying the many pathogens that circulate within them. Why do outbreaks of the same pathogen peak at different times across regions? Within the same region, why do some pathogens peak together while others peak weeks or months apart? These patterns are particularly interesting from a community perspective because we still have limited understanding of how the circulation of one pathogen affects the spread of another. Our goal is to understand and predict the dynamics of individual pathogens and use these insights to develop a unifying theory of pathogen community dynamics.
+Why do pathogens show different outbreak patterns across time and space? Human populations provide a natural laboratory for studying these patterns. Outbreaks of the same pathogen can peak at different times across regions. Within a region, some pathogens peak together while others peak weeks or months apart. These patterns are particularly interesting from a community perspective because we still have limited understanding of how the circulation of one pathogen affects the spread of another. Our goal is to understand and predict the dynamics of individual pathogens and use these insights to develop a unifying theory of pathogen community dynamics.
 
 <figure>
 <a href="figure_rsv.png" title="View full-size figure"><img src="figure_rsv.png" alt="Heatmap of relative RSV case counts across Japanese prefectures from 2013 to 2019, showing a shift in the timing of seasonal outbreaks."></a>
@@ -89,7 +92,7 @@ Human populations provide a natural laboratory for studying the many pathogens t
 
 <div class="research-feature">
 
-What can we learn about an epidemic when only a fraction of infections are reported? For enterovirus D68, models that fit the same case counts can give different predictions about the next outbreak. Measuring antibodies in children helped us distinguish between those predictions. Viral genomes offer another view of transmission. During a SARS-CoV-2 outbreak among US Marine recruits, sequence data helped us distinguish separate introductions from spread within the training center. We are interested in combining different sources of evidence to study how population immunity and pathogen evolution shape future outbreaks.
+How can antibodies and viral genomes help us reconstruct past outbreaks and predict future ones? For enterovirus D68, models that fit the same case counts can give different predictions about the next outbreak. Measuring antibodies in children helped us distinguish between those predictions. Viral genomes offer another view of transmission. During a SARS-CoV-2 outbreak among US Marine recruits, sequence data helped us distinguish separate introductions from spread within the training center. We are interested in combining different sources of evidence to study how population immunity and pathogen evolution shape future outbreaks.
 
 <figure>
 <a href="figure_sero.png" title="View full-size figure"><img src="figure_sero.png" alt="Enterovirus D68 incidence predictions based on cases alone and on cases plus serology, compared with observations held out of the model fit."></a>
@@ -108,7 +111,7 @@ What can we learn about an epidemic when only a fraction of infections are repor
 
 <div class="research-feature">
 
-We develop mathematical theory and statistical methods to understand how transmission changes across scales. At the scale of a single outbreak, we study how the timing of transmission links the speed of epidemic growth to the average number of secondary infections caused by each case. Over longer time scales, we ask why epidemics vary in size and timing from one year to the next. We are currently developing semi-mechanistic models that allow efficient estimation of transmission patterns from long-term surveillance data.
+How can we infer changes in transmission during a single infection and across many outbreaks? We develop mathematical theory and statistical methods to study transmission at both scales. Within an outbreak, the timing of transmission during each infection links the speed of epidemic growth to the average number of secondary infections caused by each case. Over longer time scales, we ask why epidemics vary in size and timing from one year to the next. We are currently developing semi-mechanistic models that allow efficient estimation of transmission patterns from long-term surveillance data.
 
 <figure>
 <a href="figure_transmission.png" title="View full-size figure"><img src="figure_transmission.png" alt="Between-household serial intervals for Delta and Omicron have similar distributions, both peaking around two to three days."></a>

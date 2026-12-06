@@ -1,3 +1,9 @@
+<header class="papers-heading">
+    <h1 id="{{ .Page.Title | anchorize }}">{{ .Page.Title }}</h1>
+    {{- range where site.Params.footer.links "name" "Google Scholar" }}
+    <a href="{{ .url }}">{{ .name }}</a>
+    {{- end }}
+</header>
 <div class="paper-search" role="search" aria-label="Publications" hidden>
     <label for="paper-query">Search papers</label>
     <input id="paper-query" type="search" placeholder="Author, title, journal, year, or abstract">

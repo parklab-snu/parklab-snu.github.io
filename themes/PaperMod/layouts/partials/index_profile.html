@@ -30,9 +30,9 @@
             height="{{ .imageHeight | default 150 }}" width="{{ .imageWidth | default 150 }}" />
         {{- end }}
         {{- end }}
-        <h1>{{ .title | default site.Title | markdownify }}</h1>
+        {{- with .title }}<h1>{{ . | markdownify }}</h1>{{ end }}
         {{- partial "social_icons.html" -}}
-        <span>{{ .subtitle | markdownify }}</span>
+        {{- with .subtitle }}<span>{{ . | markdownify }}</span>{{ end }}
 
         {{- with .buttons }}
         <div class="buttons">

@@ -59,19 +59,15 @@ params:
     math: true
     profileMode:
           enabled: true
-          title: Park Lab
-          subtitle: "The Park Lab at Seoul National University works at the interface of infectious disease dynamics and theoretical ecology. We use mathematical models and data to study how pathogens spread, how species coexist, and how people make decisions together. We’re interested in when the same theory can help explain patterns across these systems."
-          imageUrl: "picture.png"
-          imageWidth: 160
-          imageHeight: 160
 
-    socialIcons:
-        - name: Email
-          url: mailto:sangwoopark@snu.ac.kr
-        - name: Google Scholar
-          url: https://scholar.google.com/citations?user=ZSCrs78AAAAJ&hl=en&oi=ao
-        - name: GitHub
-          url: https://github.com/parklab-snu
+    footer:
+        links:
+            - name: Email
+              url: mailto:sangwoopark@snu.ac.kr
+            - name: Google Scholar
+              url: https://scholar.google.com/citations?user=ZSCrs78AAAAJ&hl=en&oi=ao
+            - name: GitHub
+              url: https://github.com/parklab-snu
 
     assets:
         disableScrollBarStyle: true

@@ -1,5 +1,6 @@
 <section class="home-themes" aria-labelledby="home-themes-title">
     <h2 id="home-themes-title">Research</h2>
+    {{ with .Params.homeIntro }}<p>{{ . }}</p>{{ end }}
     <ul class="home-theme-grid" role="list">
         {{ range .Fragments.Headings }}
             {{ range .Headings }}

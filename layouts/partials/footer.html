@@ -1,5 +1,12 @@
 {{- if not (.Param "hideFooter") }}
 <footer class="footer">
+    {{- with site.Params.footer.links }}
+    <nav class="footer-links" aria-label="Lab links">
+        {{- range . }}
+        <a href="{{ .url }}">{{ .name }}</a>
+        {{- end }}
+    </nav>
+    {{- end }}
     {{- if not site.Params.footer.hideCopyright }}
     {{- if site.Copyright }}
     <span>{{ site.Copyright | markdownify }}</span>
