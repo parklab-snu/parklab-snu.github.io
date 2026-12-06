@@ -1,51 +1,5 @@
 <div class="paper-search" role="search" aria-label="Publications" hidden>
     <label for="paper-query">Search papers</label>
-    <input id="paper-query" type="search" placeholder="Author, title, journal, or year">
+    <input id="paper-query" type="search" placeholder="Author, title, journal, year, or abstract">
     <div id="paper-count" role="status"></div>
 </div>
-
-<script>
-document.addEventListener('DOMContentLoaded', () => {
-    const input = document.getElementById('paper-query');
-    const count = document.getElementById('paper-count');
-    const groups = [];
-
-    function normalize(text) {
-        return text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-    }
-
-    // Each Markdown section contains one paragraph per citation.
-    for (const element of input.closest('.post-content').children) {
-        if (element.tagName === 'H2') {
-            groups.push({ heading: element, papers: [] });
-        } else if (element.tagName === 'P' && groups.length) {
-            const text = normalize(element.textContent);
-            const year = text.match(/\b(?:19|20)\d{2}\b/)?.[0];
-            groups[groups.length - 1].papers.push({ element, text, year });
-        }
-    }
-
-    function filterPapers() {
-        const terms = normalize(input.value).match(/\S+/g) || [];
-        let matches = 0;
-        for (const { heading, papers } of groups) {
-            let groupMatches = 0;
-            for (const { element, text, year } of papers) {
-                const visible = terms.every(term =>
-                    /^(?:19|20)\d{2}$/.test(term) ? term === year : text.includes(term));
-                element.hidden = !visible;
-                if (visible) groupMatches++;
-            }
-            heading.hidden = groupMatches === 0 && terms.length > 0;
-            matches += groupMatches;
-        }
-        if (!terms.length) count.textContent = '';
-        else if (!matches) count.textContent = 'No matching papers.';
-        else count.textContent = matches === 1 ? '1 matching paper' : matches + ' matching papers';
-    }
-
-    input.addEventListener('input', filterPapers);
-    window.addEventListener('pageshow', filterPapers);
-    input.closest('.paper-search').hidden = false;
-});
-</script>

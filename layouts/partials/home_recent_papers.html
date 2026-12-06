@@ -1,14 +1,12 @@
-{{/* The Papers page groups citations by heading, with one paragraph per paper.
-     Keep the archive order and include only published sections. */}}
-{{ $papers := slice }}
-{{ $published := false }}
-{{ range findRE `(?s)<h2\b[^>]*>.*?</h2>|<p>.*?</p>` .Content }}
-    {{ if hasPrefix . "<h2" }}
-        {{ $published = findRE `^(?:[0-9]{4}|Pre-[0-9]{4}\.[0-9]+)$` (. | plainify) }}
-    {{ else if $published }}
-        {{ $papers = $papers | append . }}
-        {{ if eq (len $papers) 4 }}{{ break }}{{ end }}
+{{ $recent := slice }}
+{{ range site.Data.publications }}
+    {{ if not .preprints }}
+        {{ range .papers }}
+            {{ $citation := printf "%s [\\[DOI\\]](https://doi.org/%s)" .citation .doi }}
+            {{ $recent = $recent | append ($.RenderString $citation) }}
+            {{ if eq (len $recent) 4 }}{{ break }}{{ end }}
+        {{ end }}
     {{ end }}
+    {{ if eq (len $recent) 4 }}{{ break }}{{ end }}
 {{ end }}
-
-{{ partial "home_archive_list.html" (dict "page" . "heading" "Recent papers" "entries" $papers) }}
+{{ partial "home_archive_list.html" (dict "page" . "heading" "Recent papers" "entries" $recent) }}

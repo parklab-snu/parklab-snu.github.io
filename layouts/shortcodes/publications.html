@@ -1,0 +1,36 @@
+{{ $abstracts := site.Data.paper_abstracts | default dict }}
+{{ range site.Data.publications }}
+<section class="paper-group" aria-labelledby="{{ .heading | anchorize }}">
+    <h2 id="{{ .heading | anchorize }}">{{ .heading }}</h2>
+    {{ range .papers }}
+        {{ $id := printf "paper-%s" (md5 .doi) }}
+        {{ $cacheKey := .doi }}
+        {{ with .preprint_version }}{{ $cacheKey = printf "%sv%v" $cacheKey . }}{{ end }}
+        {{ $abstract := index $abstracts $cacheKey }}
+        <article class="paper-entry">
+            <div class="paper-citation">{{ $.Page.RenderString (dict "display" "block") .citation }}</div>
+            <div class="paper-actions">
+                <details class="paper-abstract" name="{{ $id }}"{{ if eq $abstract nil }} data-doi="{{ .doi }}"{{ with .preprint_server }} data-server="{{ . }}"{{ end }}{{ with .preprint_version }} data-version="{{ . }}"{{ end }}{{ end }}>
+                    <summary>[Abstract]</summary>
+                    <div class="paper-panel">
+                        {{ if ne $abstract nil }}
+                            {{ range $abstract }}<p class="abstract-paragraph">{{ . | htmlUnescape }}</p>{{ else }}<p>No abstract is listed for this publication.</p>{{ end }}
+                        {{ else }}
+                            <div class="abstract-text" aria-live="polite"></div>
+                            <noscript><a href="https://doi.org/{{ .doi }}">Read the abstract on the publisher’s site</a></noscript>
+                        {{ end }}
+                    </div>
+                </details>
+                <details class="paper-cite" name="{{ $id }}">
+                    <summary>[CITE]</summary>
+                    <div class="paper-panel"><pre><code>{{ .bibtex }}</code></pre></div>
+                </details>
+                {{ with .code }}<a class="paper-code" href="{{ . }}">[CODE]</a>{{ end }}
+                <a class="paper-doi" href="https://doi.org/{{ .doi }}">[DOI]</a>
+            </div>
+        </article>
+    {{ end }}
+</section>
+{{ end }}
+{{ $script := resources.Get "js/papers.js" | js.Build (dict "targetPath" "js/papers.js" "format" "esm") | fingerprint }}
+<script type="module" src="{{ $script.RelPermalink }}"></script>

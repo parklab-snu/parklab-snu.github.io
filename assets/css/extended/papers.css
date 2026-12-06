@@ -23,3 +23,96 @@
     color: var(--secondary);
     font-size: var(--headersize);
 }
+
+.paper-entry {
+    margin: 0 0 1.25rem;
+}
+
+.paper-entry[hidden],
+.paper-group[hidden] {
+    display: none;
+}
+
+.paper-citation p {
+    margin-bottom: 0.2rem;
+}
+
+.paper-actions {
+    display: grid;
+    grid-template-columns: repeat(4, max-content) minmax(0, 1fr);
+    align-items: baseline;
+    gap: 0 0.65rem;
+    font-size: 0.9rem;
+}
+
+.paper-actions > details {
+    display: contents;
+}
+
+.paper-actions summary,
+.paper-actions > a {
+    grid-row: 1;
+    padding: 0.2rem 0;
+    color: #425579;
+    cursor: pointer;
+    list-style: none;
+    box-shadow: none;
+    text-decoration: none;
+}
+
+.paper-actions summary::-webkit-details-marker {
+    display: none;
+}
+
+.paper-abstract summary { grid-column: 1; }
+.paper-cite summary { grid-column: 2; }
+.paper-code { grid-column: 3; }
+.paper-doi { grid-column: 4; }
+.paper-cite + .paper-doi { grid-column: 3; }
+
+.paper-actions summary:hover,
+.paper-actions > a:hover,
+.paper-actions details[open] > summary {
+    text-decoration: underline;
+    text-underline-offset: 0.16em;
+}
+
+.paper-actions summary:focus-visible,
+.paper-actions a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+.paper-panel {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    min-width: 0;
+    margin: 0.35rem 0;
+    padding: 0.6rem 0.85rem;
+    border-left: 2px solid var(--border);
+    font-size: 1rem;
+    line-height: 1.55;
+}
+
+/* Older browsers can leave both disclosures open at once. */
+.paper-cite .paper-panel {
+    grid-row: 3;
+}
+
+.paper-panel p:last-child,
+.paper-panel pre {
+    margin: 0;
+}
+
+.paper-panel pre code {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.paper-actions details::details-content {
+    display: contents;
+}
+
+.paper-actions details:not([open]) > .paper-panel {
+    display: none;
+}

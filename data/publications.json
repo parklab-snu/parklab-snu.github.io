@@ -1,0 +1,318 @@
+[
+  {
+    "heading": "Preprints",
+    "papers": [
+      {
+        "doi": "10.64898/2026.09.29.755292",
+        "citation": "**Kim, J.** and **Park, S.W.**, 2026. Predicting the long-term impact of AI assistants on collective intelligence. bioRxiv.",
+        "code": "https://github.com/parklab-snu/collective-intelligence-with-AI",
+        "preprint_version": 1,
+        "bibtex": "@article{kim2026predicting,\n  title = {{Predicting the long-term impact of AI assistants on collective intelligence}},\n  author = {Kim, J. and Park, S. W.},\n  journal = {bioRxiv},\n  year = {2026},\n  doi = {10.64898/2026.09.29.755292}\n}",
+        "preprint_server": "biorxiv"
+      },
+      {
+        "doi": "10.64898/2026.09.21.26363521",
+        "citation": "Jamieson, N., **Park, S.W.**, Ainslie, K., Xu, J., Funk, S., Ward, T., Overton, C.E., Meyers, L.A. and Abbott, S., 2026. A within-host-informed event-time framework linking epidemiological delay distributions. medRxiv.",
+        "code": "https://github.com/epiENGAGE/Within-host-time-delay-paper",
+        "preprint_version": 1,
+        "bibtex": "@article{jamieson2026a,\n  title = {{A within-host-informed event-time framework linking epidemiological delay distributions}},\n  author = {Jamieson, N. and Park, S. W. and Ainslie, K. and Xu, J. and Funk, S. and Ward, T. and Overton, C. E. and Meyers, L. A. and Abbott, S.},\n  journal = {medRxiv},\n  year = {2026},\n  doi = {10.64898/2026.09.21.26363521}\n}",
+        "preprint_server": "medrxiv"
+      },
+      {
+        "doi": "10.64898/2026.08.29.26361716",
+        "citation": "Pillai A.N., **Park S.W.**, Lipsitch M., Cowling B.J., Cobey S., 2026. Heterogeneity in pre-vaccination population immunity can contribute to variability in vaccine effectiveness estimates. medRxiv.",
+        "code": "https://github.com/cobeylab/heterogeneity_in_pre-vax_immunity_contributes_to_ve_variability",
+        "preprint_version": 1,
+        "bibtex": "@article{pillai2026heterogeneity,\n  title = {{Heterogeneity in pre-vaccination population immunity can contribute to variability in vaccine effectiveness estimates}},\n  author = {Pillai, A. and Park, S. W. and Lipsitch, M. and Cowling, B. J. and Cobey, S.},\n  journal = {medRxiv},\n  year = {2026},\n  doi = {10.64898/2026.08.29.26361716}\n}",
+        "preprint_server": "medrxiv"
+      },
+      {
+        "doi": "10.64898/2026.05.27.728210",
+        "citation": "**Park, S.W.**, Levine, J. and Grenfell, B., 2026. Unifying coexistence theory for ecological communities and pathogen strain competition. bioRxiv.",
+        "preprint_version": 1,
+        "bibtex": "@article{park2026unifying,\n  title = {{Unifying coexistence theory for ecological communities and pathogen strain competition}},\n  author = {Park, S. W. and Levine, J. and Grenfell, B.},\n  journal = {bioRxiv},\n  year = {2026},\n  doi = {10.64898/2026.05.27.728210}\n}",
+        "preprint_server": "biorxiv"
+      },
+      {
+        "doi": "10.1101/2025.10.18.25338292",
+        "citation": "Shin, C.Y., **Park, S.W.**, Viboud, C., Sabeti, P.C., Fraser, C. and Sun, K., 2025. Transmission Waiting Time: A Unifying Metric for Outbreak Controllability. medRxiv.",
+        "preprint_version": 3,
+        "bibtex": "@article{shin2025transmission,\n  title = {{Transmission Waiting Time: A Unifying Metric for Outbreak Controllability}},\n  author = {Shin, C. Y. and Park, S. W. and Viboud, C. and Sabeti, P. C. and Fraser, C. and Sun, K.},\n  journal = {medRxiv},\n  year = {2025},\n  doi = {10.1101/2025.10.18.25338292}\n}",
+        "preprint_server": "medrxiv"
+      }
+    ],
+    "preprints": true
+  },
+  {
+    "heading": "2026",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.2623502123",
+        "citation": "**Park, S.W.**, 2026. Strategic coexistence theory for evolutionary games.  *PNAS*, 123(48) e2623502123.",
+        "code": "https://github.com/parklab-snu/coexistence-strategy",
+        "bibtex": "@article{park2026strategic,\n  title = {{Strategic coexistence theory for evolutionary games}},\n  author = {Park, Sang Woo},\n  journal = {Proceedings of the National Academy of Sciences},\n  year = {2026},\n  volume = {123},\n  number = {48},\n  pages = {e2623502123},\n  doi = {10.1073/pnas.2623502123}\n}"
+      },
+      {
+        "doi": "10.1098/rsif.2026.0205",
+        "citation": "**Park, S.W.**, 2026. Delayed introduction, transmission variation and susceptible dynamics explain spatial asynchrony during Republic of Korea's large pertussis outbreak. *Journal of The Royal Society Interface*, 23(243), 20260205.",
+        "code": "https://github.com/parklab-snu/asynchrony-pertussis",
+        "bibtex": "@article{park2026delayed,\n  title = {{Delayed introduction, transmission variation and susceptible dynamics explain spatial asynchrony during Republic of Korea's large pertussis outbreak}},\n  author = {Park, Sang Woo},\n  journal = {Journal of the Royal Society Interface},\n  year = {2026},\n  volume = {23},\n  number = {243},\n  pages = {20260205},\n  doi = {10.1098/rsif.2026.0205}\n}"
+      },
+      {
+        "doi": "10.1371/journal.pcbi.1014784",
+        "citation": "Benhamou, W., Howerton, E., **Park, S.W.**, Viboud, C., Metcalf, C.J.E. and Grenfell, B.T., 2026. Leveraging perturbations to infer the population dynamics of human rhinovirus and interaction of influenza A virus. *PLoS Computational Biology*, 22(9), e1014784.",
+        "code": "https://github.com/WakinyanB/Rhinovirus_dynamics",
+        "bibtex": "@article{benhamou2026leveraging,\n  title = {{Leveraging perturbations to infer the population dynamics of human rhinovirus and interaction of influenza A virus}},\n  author = {Benhamou, Wakinyan and Howerton, Emily and Park, Sang Woo and Viboud, Cécile and Metcalf, C Jessica E and Grenfell, Bryan T},\n  journal = {PLOS Computational Biology},\n  year = {2026},\n  volume = {22},\n  number = {9},\n  pages = {e1014784},\n  doi = {10.1371/journal.pcbi.1014784}\n}"
+      },
+      {
+        "doi": "10.1073/pnas.2517518122",
+        "citation": "**Park, S.W.**, Nielsen, B.F., Howerton, E., Grenfell, B.T. and Cobey, S., 2026. Susceptible host dynamics explain pathogen resilience to perturbations. *PNAS*, 123(1), e2517518122.",
+        "code": "https://github.com/cobeylab/return-time",
+        "bibtex": "@article{park2026susceptible,\n  title = {{Susceptible host dynamics explain pathogen resilience to perturbations}},\n  author = {Park, Sang Woo and Nielsen, Bjarke Frost and Howerton, Emily and Grenfell, Bryan T and Cobey, Sarah},\n  journal = {Proceedings of the National Academy of Sciences},\n  year = {2026},\n  volume = {123},\n  number = {1},\n  pages = {e2517518122},\n  doi = {10.1073/pnas.2517518122}\n}"
+      }
+    ]
+  },
+  {
+    "heading": "2025",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.2509184122",
+        "citation": "Nielsen, B.F., **Park, S.W.**, Howerton, E., Lorentzen, O.F., Jensen, M.H., and Grenfell, B.T., 2025. Complex multiannual cycles of Mycoplasma pneumoniae: persistence and the role of stochasticity. *PNAS*, 122(52), e2509184122.",
+        "bibtex": "@article{nielsen2025complex,\n  title = {{Complex multiannual cycles of Mycoplasma pneumoniae: Persistence and the role of stochasticity}},\n  author = {Nielsen, Bjarke Frost and Park, Sang Woo and Howerton, Emily and Lorentzen, Olivia Frost and Jensen, Mogens H and Grenfell, Bryan T},\n  journal = {Proceedings of the National Academy of Sciences},\n  year = {2025},\n  volume = {122},\n  number = {52},\n  pages = {e2509184122},\n  doi = {10.1073/pnas.2509184122}\n}"
+      },
+      {
+        "doi": "10.1038/s41467-025-66184-y",
+        "citation": "**Park, S.W.**, Holmdahl, I., Howerton, E., Yang. W., Baker, R.E., Vecchi, G.A., Cobey, S., Metcalf, C.J.E., and Grenfell, B.T., 2025. Interplay between climate and childhood mixing can explain a sudden shift in RSV seasonality in Japan. *Nature Communications*. 16, 11385.",
+        "code": "https://github.com/parksw3/perturbation",
+        "bibtex": "@article{park2025interplay,\n  title = {{Interplay between climate and childhood mixing can explain a sudden shift in RSV seasonality in Japan}},\n  author = {Park, Sang Woo and Holmdahl, Inga and Howerton, Emily and Yang, Wenchang and Baker, Rachel E and Vecchi, Gabriel A and Cobey, Sarah and Metcalf, C Jessica E and Grenfell, Bryan T},\n  journal = {Nature Communications},\n  year = {2025},\n  volume = {16},\n  number = {1},\n  pages = {11385},\n  doi = {10.1038/s41467-025-66184-y}\n}"
+      }
+    ]
+  },
+  {
+    "heading": "Pre-2025.9",
+    "papers": [
+      {
+        "doi": "10.1016/S1473-3099(25)00349-4",
+        "citation": "Nguyen-Tran, H.<sup>§</sup>, **Park, S.W.**<sup>§</sup>, Vogt, M.R.<sup>§</sup>, Permaul, P.<sup>§</sup>, Spaulding, A.B., Hernandez, M.L., Bohl, J.A., Godbole, S., Ruckwardt, T.J., Krug, P.W., Moss, D.L., Derrien-Colemyn, A., Chowdhury, A., Dziubla, G., Wang, L., Castro, M., Narpala, S.R., Longtine, E.R., Henry, A.R., Ngo, T.-T.B., Dzantiev, L., Sigal, G.B., Metcalf, C.J.E., Kimberlin, D.W., Dominguez, S.R., Mittelman, A., McDermott, A.B., Serebryannyy, L.A., Grenfell, B., Messacar, K., and Douek, D.C., 2025. Dynamics of endemic virus re-emergence in children in the USA following the COVID-19 pandemic (2022–23): a prospective, multicentre, longitudinal, immunoepidemiological surveillance study. *Lancet Infectious Diseases*.\\\n<sup>§</sup>Contributed equally.",
+        "bibtex": "@article{nguyentran2026dynamics,\n  title = {{Dynamics of endemic virus re-emergence in children in the USA following the COVID-19 pandemic (2022-23): a prospective, multicentre, longitudinal, immunoepidemiological surveillance study}},\n  author = {Nguyen-Tran, Hai and Park, Sang Woo and Vogt, Matthew R and Permaul, Perdita and Spaulding, Alicen B and Hernandez, Michelle L and Bohl, Jennifer A and Godbole, Sucheta and Ruckwardt, Tracy J and Krug, Peter W and Moss, Daniel L and Derrien-Colemyn, Alexandrine and Chowdhury, Ananda and Dziubla, Gabrielle and Wang, Lu and Castro, Mike and Narpala, Sandeep R and Longtine, Elizabeth R and Henry, Amy R and Ngo, Teri-T B and Dzantiev, Leonid and Sigal, George B and Metcalf, C Jessica and Kimberlin, David W and Dominguez, Samuel R and Mittelman, Abraham and McDermott, Adrian B and Serebryannyy, Leonid A and Grenfell, Bryan and Messacar, Kevin and Douek, Daniel C},\n  journal = {Lancet Infectious Diseases},\n  year = {2026},\n  volume = {26},\n  number = {1},\n  pages = {22--33},\n  doi = {10.1016/S1473-3099(25)00349-4}\n}"
+      },
+      {
+        "doi": "10.1038/s41467-025-62358-w",
+        "citation": "Howerton, E., Williams, T.C., Casalegno, J.-S., Dominguez, S., Gunson, R., Messacar, K., Metcalf, C.J.E., **Park, S.W.**, Viboud, C., and Grenfell, B.T., 2025. Using COVID-19 pandemic perturbation to model RSV-hMPV interactions and potential implications under RSV interventions. *Nature Communications* 16(1), 7261.",
+        "code": "https://github.com/eahowerton/hmpv-rsv-intervention",
+        "bibtex": "@article{howerton2025using,\n  title = {{Using COVID-19 pandemic perturbation to model RSV-hMPV interactions and potential implications under RSV interventions}},\n  author = {Howerton, Emily and Williams, Thomas C and Casalegno, Jean-Sébastien and Dominguez, Samuel and Gunson, Rory and Messacar, Kevin and Metcalf, C Jessica E and Park, Sang Woo and Viboud, Cécile and Grenfell, Bryan T},\n  journal = {Nature Communications},\n  year = {2025},\n  volume = {16},\n  number = {1},\n  pages = {7261},\n  doi = {10.1038/s41467-025-62358-w}\n}"
+      },
+      {
+        "doi": "10.1016/j.epidem.2024.100808",
+        "citation": "**Park, S.W.**, Noble, B., Howerton, E., Nielsen, B.F., Lentz, S., Ambroggio, L., Dominguez, S., Messacar, K., and Grenfell, B.T., 2024. Predicting the impact of non-pharmaceutical interventions against COVID-19 on Mycoplasma pneumoniae in the United States. *Epidemics* 49, 100808.",
+        "code": "https://github.com/parksw3/mycoplasma_pred",
+        "bibtex": "@article{park2024predicting,\n  title = {{Predicting the impact of non-pharmaceutical interventions against COVID-19 on Mycoplasma pneumoniae in the United States}},\n  author = {Park, Sang Woo and Noble, Brooklyn and Howerton, Emily and Nielsen, Bjarke F and Lentz, Sarah and Ambroggio, Lilliam and Dominguez, Samuel and Messacar, Kevin and Grenfell, Bryan T},\n  journal = {Epidemics},\n  year = {2024},\n  volume = {49},\n  pages = {100808},\n  doi = {10.1016/j.epidem.2024.100808}\n}"
+      },
+      {
+        "doi": "10.1371/journal.pcbi.1012520",
+        "citation": "Charniga, K., **Park, S.W.**, Akhmetzhanov, A.R., Cori, A., Dushoff, J., Funk, S., Gostic, K.M., Linton, N.M., Lison, A., Overton, C.E., Pulliam, J.R.C., Ward, T., Cauchemez, S., and Abbott, S., 2024. Best practices for estimating and reporting epidemiological delay distributions of infectious diseases using public health surveillance and healthcare data. *PLoS Computational Biology*, 20 (10) e1012520.",
+        "bibtex": "@article{charniga2024best,\n  title = {{Best practices for estimating and reporting epidemiological delay distributions of infectious diseases}},\n  author = {Charniga, Kelly and Park, Sang Woo and Akhmetzhanov, Andrei R and Cori, Anne and Dushoff, Jonathan and Funk, Sebastian and Gostic, Katelyn M and Linton, Natalie M and Lison, Adrian and Overton, Christopher E and Pulliam, Juliet R C and Ward, Thomas and Cauchemez, Simon and Abbott, Sam},\n  journal = {PLOS Computational Biology},\n  year = {2024},\n  volume = {20},\n  number = {10},\n  pages = {e1012520},\n  doi = {10.1371/journal.pcbi.1012520}\n}"
+      },
+      {
+        "doi": "10.1073/pnas.2403808121",
+        "citation": "**Park, S.W.**, Lawal, T., Marin, M., Marlow, M.A., Grenfell, B.T., Masters, N.B., 2024. Modeling the population-level impact of a third dose of MMR vaccine on a mumps outbreak at the University of Iowa. *PNAS*, 121 (43) e2403808121. **Press coverage by [Nature](https://www.nature.com/articles/d41586-024-03352-y)**.",
+        "code": "https://github.com/parksw3/mumps",
+        "bibtex": "@article{park2024modeling,\n  title = {{Modeling the population-level impact of a third dose of MMR vaccine on a mumps outbreak at the University of Iowa}},\n  author = {Park, Sang Woo and Lawal, Tomi and Marin, Mona and Marlow, Mariel A and Grenfell, Bryan T and Masters, Nina B},\n  journal = {Proceedings of the National Academy of Sciences},\n  year = {2024},\n  volume = {121},\n  number = {43},\n  pages = {e2403808121},\n  doi = {10.1073/pnas.2403808121}\n}"
+      },
+      {
+        "doi": "10.1126/science.adq0072",
+        "citation": "**Park, S.W.**, Cobey, S., Metcalf, C.J.E., Levine, J.M., and Grenfell, B.T., 2024. Predicting pathogen mutual invasibility and co-circulation. *Science*, 386(6718), 175-179.",
+        "bibtex": "@article{park2024predictingpathogen,\n  title = {{Predicting pathogen mutual invasibility and co-circulation}},\n  author = {Park, Sang Woo and Cobey, Sarah and Metcalf, C Jessica E and Levine, Jonathan M and Grenfell, Bryan T},\n  journal = {Science},\n  year = {2024},\n  volume = {386},\n  number = {6718},\n  pages = {175--179},\n  doi = {10.1126/science.adq0072}\n}",
+        "code": "https://github.com/parksw3/PIT"
+      },
+      {
+        "doi": "10.1016/j.epidem.2024.100776",
+        "citation": "Yang, Q., **Park, S.W.**, Saad-Roy, C.M., Ahmad, I., Viboud, C., Arinaminpathy, N., and Grenfell, B.T., 2024. Assessing population-level target product profiles of universal human influenza A vaccines. *Epidemics*, 48, 100776.",
+        "code": "https://github.com/kikiyang/BroadFluAVacModel",
+        "bibtex": "@article{yang2024assessing,\n  title = {{Assessing population-level target product profiles of universal human influenza A vaccines}},\n  author = {Yang, Qiqi and Park, Sang Woo and Saad-Roy, Chadi M and Ahmad, Isa and Viboud, Cécile and Arinaminpathy, Nimalan and Grenfell, Bryan T},\n  journal = {Epidemics},\n  year = {2024},\n  volume = {48},\n  pages = {100776},\n  doi = {10.1016/j.epidem.2024.100776}\n}"
+      },
+      {
+        "doi": "10.1007/s11538-024-01326-9",
+        "citation": "Earn, D.J., **Park, S.W.**, amd Bolker, B.M., 2024. Fitting Epidemic Models to Data: A Tutorial in Memory of Fred Brauer. *Bulletin of Mathematical Biology*, 86(9), 1-32.",
+        "bibtex": "@article{earn2024fitting,\n  title = {{Fitting Epidemic Models to Data: A Tutorial in Memory of Fred Brauer}},\n  author = {Earn, David J D and Park, Sang Woo and Bolker, Benjamin M},\n  journal = {Bulletin of Mathematical Biology},\n  year = {2024},\n  volume = {86},\n  number = {9},\n  pages = {109},\n  doi = {10.1007/s11538-024-01326-9}\n}"
+      },
+      {
+        "doi": "10.1038/s41598-024-64624-1",
+        "citation": "Holmdahl, I., Bents, S.J., Baker, R.E., Casalegno, J.S., Trovão, N.S., **Park, S.W.**, Metcalf, C.J.E., and Grenfell, B.T., 2024. Differential impact of COVID-19 non-pharmaceutical interventions on the epidemiological dynamics of respiratory syncytial virus subtypes A and B. *Scientific Reports*, 14(1), 14527.",
+        "code": "https://github.com/sbents/RSV_Subtypes",
+        "bibtex": "@article{holmdahl2024differential,\n  title = {{Differential impact of COVID-19 non-pharmaceutical interventions on the epidemiological dynamics of respiratory syncytial virus subtypes A and B}},\n  author = {Holmdahl, Inga and Bents, Samantha J and Baker, Rachel E and Casalegno, Jean-Sebastien and Trovão, Nídia Sequeira and Park, Sang Woo and Metcalf, Jessica E and Viboud, Cécile and Grenfell, Bryan},\n  journal = {Scientific Reports},\n  year = {2024},\n  volume = {14},\n  number = {1},\n  pages = {14527},\n  doi = {10.1038/s41598-024-64624-1}\n}"
+      },
+      {
+        "doi": "10.1016/j.epidem.2023.100736",
+        "citation": "**Park, S.W.**, Messacar, K., Douek, D.C., Spaulding, A.B., Metcalf, C.J.E., and Grenfell, B. T., 2024. Predicting the impact of COVID-19 non-pharmaceutical intervention on short-and medium-term dynamics of enterovirus D68 in the US. *Epidemics*, 46, 100736.",
+        "code": "https://github.com/parksw3/enteronpi",
+        "bibtex": "@article{park2024predictingthe,\n  title = {{Predicting the impact of COVID-19 non-pharmaceutical intervention on short- and medium-term dynamics of enterovirus D68 in the US}},\n  author = {Park, Sang Woo and Messacar, Kevin and Douek, Daniel C and Spaulding, Alicen B and Metcalf, C Jessica E and Grenfell, Bryan T},\n  journal = {Epidemics},\n  year = {2024},\n  volume = {46},\n  pages = {100736},\n  doi = {10.1016/j.epidem.2023.100736}\n}"
+      },
+      {
+        "doi": "10.1038/s41467-024-45462-1",
+        "citation": "Yang, Q., Wang, B., Lemey, P., Dong, L., Mu, T., Wiebe, R. A., Guo, F., Sequeira Trovao, N., **Park, S.W.**, Lweis, N., Tsui, J.L.-H., Bajaj, S., Cheng, Y., Yang, L., Haba, Y., Li, B., Zhang, G., Pybus, O.G., Tian, H., and Grenfell, B.T., 2024. Synchrony of Bird Migration with Global Dispersal of Avian Influenza Reveals Exposed Bird Orders. *Nature Communications*, 15(1), 1126.",
+        "code": "https://github.com/gogofxd/InfluenzaWildBirdHost",
+        "bibtex": "@article{yang2024synchrony,\n  title = {{Synchrony of Bird Migration with Global Dispersal of Avian Influenza Reveals Exposed Bird Orders}},\n  author = {Yang, Qiqi and Wang, Ben and Lemey, Phillipe and Dong, Lu and Mu, Tong and Wiebe, R Alex and Guo, Fengyi and Sequeira Trovão, Nídia and Park, Sang Woo and Lewis, Nicola and Tsui, Joseph L-H and Bajaj, Sumali and Cheng, Yachang and Yang, Luojun and Haba, Yuki and Li, Bingying and Zhang, Guogang and Pybus, Oliver G and Tian, Huaiyu and Grenfell, Bryan},\n  journal = {Nature Communications},\n  year = {2024},\n  volume = {15},\n  number = {1},\n  pages = {1126},\n  doi = {10.1038/s41467-024-45462-1}\n}"
+      },
+      {
+        "doi": "10.1093/pnasnexus/pgad201",
+        "citation": "**Park, S.W.**, Daskalaki, I., Izzo, R., Aranovich, I., te Velthuis, A., Notterman, D., Metcalf, C.J.E., and Grenfell, B.T., 2023. Relative role of community transmission and campus contagion in driving the spread of SARS-CoV-2: lessons from Princeton University. *PNAS Nexus*, 2(7): pgad201.",
+        "code": "https://github.com/parksw3/university-covid",
+        "bibtex": "@article{park2023relative,\n  title = {{Relative role of community transmission and campus contagion in driving the spread of SARS-CoV-2: Lessons from Princeton University}},\n  author = {Park, Sang Woo and Daskalaki, Irini and Izzo, Robin M and Aranovich, Irina and Te Velthuis, Aartjan J W and Notterman, Daniel A and Metcalf, C Jessica E and Grenfell, Bryan T},\n  journal = {PNAS Nexus},\n  year = {2023},\n  volume = {2},\n  number = {7},\n  pages = {pgad201},\n  doi = {10.1093/pnasnexus/pgad201}\n}"
+      },
+      {
+        "doi": "10.1073/pnas.2221887120",
+        "citation": "**Park, S.W.**, Sun, K., Abbott, S., Sender, R., Bar-On, Y.M., Weitz, J.S., Funk, S., Grenfell, B.T., Backer, J.A., Wallinga, J., Viboud, C., and Dushoff, J., 2023. Inferring the differences in incubation-period and generation-interval distributions of the Delta and Omicron variants of SARS-CoV-2. *PNAS*, 120(22), e2221887120.",
+        "code": "https://github.com/parksw3/omicron-generation",
+        "bibtex": "@article{park2023inferring,\n  title = {{Inferring the differences in incubation-period and generation-interval distributions of the Delta and Omicron variants of SARS-CoV-2}},\n  author = {Park, Sang Woo and Sun, Kaiyuan and Abbott, Sam and Sender, Ron and Bar-On, Yinon M and Weitz, Joshua S and Funk, Sebastian and Grenfell, Bryan T and Backer, Jantien A and Wallinga, Jacco and Viboud, Cecile and Dushoff, Jonathan},\n  journal = {Proceedings of the National Academy of Sciences},\n  year = {2023},\n  volume = {120},\n  number = {22},\n  pages = {e2221887120},\n  doi = {10.1073/pnas.2221887120}\n}"
+      },
+      {
+        "doi": "10.1093/pnasnexus/pgad106",
+        "citation": "**Park, S.W.**, Dushoff, J., Grenfell, B.T., and Weitz, J.S., 2023. Intermediate levels of asymptomatic transmission can lead to the highest levels of epidemic fatalities. *PNAS Nexus*, 2(4): pgad106.",
+        "code": "https://github.com/parksw3/asymptomaticvariant",
+        "bibtex": "@article{park2023intermediate,\n  title = {{Intermediate levels of asymptomatic transmission can lead to the highest epidemic fatalities}},\n  author = {Park, Sang Woo and Dushoff, Jonathan and Grenfell, Bryan T and Weitz, Joshua S},\n  journal = {PNAS Nexus},\n  year = {2023},\n  volume = {2},\n  number = {4},\n  pages = {pgad106},\n  doi = {10.1093/pnasnexus/pgad106}\n}"
+      },
+      {
+        "doi": "10.1016/j.epidem.2022.100664",
+        "citation": "Harris, J.D.<sup>§</sup>, **Park, S.W.**<sup>§</sup>, Dushoff, J., and Weitz, J.S., 2022. How time-scale differences in asymptomatic and symptomatic transmission shape SARS-CoV-2 outbreak dynamics. *Epidemics*, 100664.\\\n<sup>§</sup>Contributed equally.",
+        "code": "https://github.com/Jeremy-D-Harris/Asymptomatic_Transmission_COVID",
+        "bibtex": "@article{harris2023how,\n  title = {{How time-scale differences in asymptomatic and symptomatic transmission shape SARS-CoV-2 outbreak dynamics}},\n  author = {Harris, Jeremy D and Park, Sang Woo and Dushoff, Jonathan and Weitz, Joshua S},\n  journal = {Epidemics},\n  year = {2023},\n  volume = {42},\n  pages = {100664},\n  doi = {10.1016/j.epidem.2022.100664}\n}"
+      },
+      {
+        "doi": "10.7554/eLife.77562",
+        "citation": "Lee, W.E., **Park, S.W.**, Weinberger, D.M., Olson, D., Simonsen, L., Grenfell, B.T., and Viboud, C., 2023. Direct and indirect mortality impacts of the COVID-19 pandemic in the United States, March 1, 2020 to January 1, 2022. *eLife*, 12:e77562.",
+        "code": "https://github.com/viboudc/DirectIndirectCOVID19MortalityEstimation",
+        "bibtex": "@article{lee2023direct,\n  title = {{Direct and indirect mortality impacts of the COVID-19 pandemic in the United States, March 1, 2020 to January 1, 2022}},\n  author = {Lee, Wha-Eum and Park, Sang Woo and Weinberger, Daniel M and Olson, Donald and Simonsen, Lone and Grenfell, Bryan T and Viboud, Cécile},\n  journal = {eLife},\n  year = {2023},\n  volume = {12},\n  pages = {e77562},\n  doi = {10.7554/eLife.77562}\n}"
+      },
+      {
+        "doi": "10.1073/pnas.2208895119",
+        "citation": "Baker, R.E., Saad Roy, C.M., **Park, S.W.**, Farrar, J., Metcalf, C.J.E., and Grenfell, B.T., 2022. Long-term benefits of nonpharmaceutical interventions for endemic infections are shaped by respiratory pathogen dynamics. *PNAS*, 119(49), e2208895119.",
+        "code": "https://github.com/rebaker64/longterm_NPI",
+        "bibtex": "@article{baker2022longterm,\n  title = {{Long-term benefits of nonpharmaceutical interventions for endemic infections are shaped by respiratory pathogen dynamics}},\n  author = {Baker, Rachel E and Saad-Roy, Chadi M and Park, Sang Woo and Farrar, Jeremy and Metcalf, C Jessica E and Grenfell, Bryan T},\n  journal = {Proceedings of the National Academy of Sciences},\n  year = {2022},\n  volume = {119},\n  number = {49},\n  pages = {e2208895119},\n  doi = {10.1073/pnas.2208895119}\n}"
+      },
+      {
+        "doi": "10.1016/S0140-6736(22)01277-6",
+        "citation": "Messacar, K., Baker, R.E., **Park, S.W.**, Nguyen-Tran, H., Cataldi, J.R., and Grenfell, B.T., 2022. Preparing for uncertainty: endemic paediatric viral illnesses after COVID-19 pandemic disruption. *The Lancet*, 400(10364): 1663-1665.",
+        "bibtex": "@article{messacar2022preparing,\n  title = {{Preparing for uncertainty: endemic paediatric viral illnesses after COVID-19 pandemic disruption}},\n  author = {Messacar, Kevin and Baker, Rachel E and Park, Sang Woo and Nguyen-Tran, Hai and Cataldi, Jessica R and Grenfell, Bryan},\n  journal = {The Lancet},\n  year = {2022},\n  volume = {400},\n  number = {10364},\n  pages = {1663--1665},\n  doi = {10.1016/S0140-6736(22)01277-6}\n}"
+      },
+      {
+        "doi": "10.1097/EDE.0000000000001523",
+        "citation": "Lizewski, R.A.<sup>§</sup>, Sealfon, R.S.G.<sup>§</sup>, **Park, S.W.**<sup>§</sup>, Smith, G.R.<sup>§</sup>, Porter, C.K.<sup>§</sup>, Gonzalez-Reiche, A.S.<sup>§</sup>, Ge, Y.<sup>§</sup>, Miller, C.M.<sup>§</sup>, Goforth, C.W., Pincas, H., Termini, M.S., Ramos, I., Nair, V.D., Lizewski, S.E., Alshammary, H., Cer, R.Z., Chen, H.W., George, M.-C., Arnold, C.E., Glang, L.A., Long, K.A., Malagon, F., Marayag, J.J., Nunez, E., Rice, G.K., Santa Ana, E., Schilling, M.A., Smith, D.R., Sugiharto, V.A., Sun, P., van de Guchte, A., Khan, Z., Dutta, J., Vangeti, S., Voegtly, L.J., Weir, D.L., Metcalf, C.J.E., Troyanskaya, O.G., Bishop-Lilly, K.A., Grenfell, B.T., van Bakel, H., Letizia, A.G.<sup>§</sup>, and Sealfon, S.C.<sup>§</sup>, 2022. SARS-CoV-2 outbreak dynamics in an isolated US military recruit training center with rigorous prevention measures. *Epidemiology*, 33(6): 797-807.\\\n<sup>§</sup>Contributed equally.",
+        "bibtex": "@article{lizewski2022sarscov2,\n  title = {{SARS-CoV-2 Outbreak Dynamics in an Isolated US Military Recruit Training Center With Rigorous Prevention Measures}},\n  author = {Lizewski, R. A. and Sealfon, R. S. G. and Park, S. W. and Smith, G. R. and Porter, C. K. and Gonzalez-Reiche, A. S. and Ge, Y. and Miller, C. M. and Goforth, C. W. and Pincas, H. and Termini, M. S. and Ramos, I. and Nair, V. D. and Lizewski, S. E. and Alshammary, H. and Cer, R. Z. and Chen, H. W. and George, M.-C. and Arnold, C. E. and Glang, L. A. and Long, K. A. and Malagon, F. and Marayag, J. J. and Nunez, E. and Rice, G. K. and Santa Ana, E. and Schilling, M. A. and Smith, D. R. and Sugiharto, V. A. and Sun, P. and van de Guchte, A. and Khan, Z. and Dutta, J. and Vangeti, S. and Voegtly, L. J. and Weir, D. L. and Metcalf, C. J. E. and Troyanskaya, O. G. and Bishop-Lilly, K. A. and Grenfell, B. T. and van Bakel, H. and Letizia, A. G. and Sealfon, S. C.},\n  journal = {Epidemiology},\n  year = {2022},\n  volume = {33},\n  number = {6},\n  pages = {797--807},\n  doi = {10.1097/EDE.0000000000001523}\n}"
+      },
+      {
+        "doi": "10.7554/eLife.79134",
+        "citation": "Sender, R., Bar-On, Y., **Park, S.W.**, Noor, E., Dushoff, J., and Milo, R., 2022. The unmitigated profile of COVID-19 infectiousness. *eLife*, 11:e79134.",
+        "bibtex": "@article{sender2022the,\n  title = {{The unmitigated profile of COVID-19 infectiousness}},\n  author = {Sender, Ron and Bar-On, Yinon and Park, Sang Woo and Noor, Elad and Dushoff, Jonathan and Milo, Ron},\n  journal = {eLife},\n  year = {2022},\n  volume = {11},\n  pages = {e79134},\n  doi = {10.7554/eLife.79134}\n}"
+      },
+      {
+        "doi": "10.1098/rsif.2022.0173",
+        "citation": "**Park, S.W.**, Bolker, B.M., Funk, S., Metcalf, C.J.E., Weitz, J.S., Grenfell, B.T., and Dushoff, J., 2022. The importance of the generation interval in investigating dynamics and control of new SARS-CoV-2 variants. *Journal of The Royal Society Interface*, 19: 20220173-20220173",
+        "code": "https://github.com/parksw3/newvariant",
+        "bibtex": "@article{park2022the,\n  title = {{The importance of the generation interval in investigating dynamics and control of new SARS-CoV-2 variants}},\n  author = {Park, Sang Woo and Bolker, Benjamin M and Funk, Sebastian and Metcalf, C Jessica E and Weitz, Joshua S and Grenfell, Bryan T and Dushoff, Jonathan},\n  journal = {Journal of the Royal Society Interface},\n  year = {2022},\n  volume = {19},\n  number = {191},\n  pages = {20220173},\n  doi = {10.1098/rsif.2022.0173}\n}"
+      },
+      {
+        "doi": "10.1016/S2666-5247(21)00312-8",
+        "citation": "Nguyen-Tran, H., **Park, S.W.**, Messacar, K., Dominguez, S.R., Vogt, M.R., Permar, S., Permaul, P., Hernandez, M., Douek, D.C., McDermott, A.B., Metcalf, C.J.E., Grenfell, B.T., and Spaulding, A.B., 2022. Enterovirus D68: a test case for the use of immunological surveillance to develop tools to mitigate the pandemic potential of emerging pathogens. *The Lancet Microbe*, 3(2): e83-e85.",
+        "bibtex": "@article{nguyentran2022enterovirus,\n  title = {{Enterovirus D68: a test case for the use of immunological surveillance to develop tools to mitigate the pandemic potential of emerging pathogens}},\n  author = {Nguyen-Tran, Hai and Park, Sang Woo and Messacar, Kevin and Dominguez, Samuel R and Vogt, Matthew R and Permar, Sallie and Permaul, Perdita and Hernandez, Michelle and Douek, Daniel C and McDermott, Adrian B and Metcalf, C Jessica E and Grenfell, Bryan and Spaulding, Alicen B},\n  journal = {The Lancet Microbe},\n  year = {2022},\n  volume = {3},\n  number = {2},\n  pages = {e83--e85},\n  doi = {10.1016/S2666-5247(21)00312-8}\n}"
+      },
+      {
+        "doi": "10.1038/s41559-021-01514-z",
+        "citation": "Baker, R.E., **Park, S.W.**, Wagner, C.E., and Metcalf, C.J.E., 2021. The limits of SARS-CoV-2 predictability. *Nature Ecology \\& Evolution*, 5(8): 1052-1054.",
+        "bibtex": "@article{baker2021the,\n  title = {{The limits of SARS-CoV-2 predictability}},\n  author = {Baker, Rachel E and Park, Sang Woo and Wagner, Caroline E and Metcalf, C Jessica E},\n  journal = {Nature Ecology \\& Evolution},\n  year = {2021},\n  volume = {5},\n  number = {8},\n  pages = {1052--1054},\n  doi = {10.1038/s41559-021-01514-z}\n}"
+      },
+      {
+        "doi": "10.1098/rspb.2020.1556",
+        "citation": "Dushoff, J., and **Park, S.W.**, 2021. Speed and strength of an epidemic intervention. *Proceedings of the Royal Society B: Biological Sciences*, 288(1947): 20201556.",
+        "code": "https://github.com/parksw3/speedstrength",
+        "bibtex": "@article{dushoff2021speed,\n  title = {{Speed and strength of an epidemic intervention}},\n  author = {Dushoff, Jonathan and Park, Sang Woo},\n  journal = {Proceedings of the Royal Society B: Biological Sciences},\n  year = {2021},\n  volume = {288},\n  number = {1947},\n  pages = {20201556},\n  doi = {10.1098/rspb.2020.1556}\n}"
+      },
+      {
+        "doi": "10.1126/scitranslmed.abd2400",
+        "citation": "**Park, S.W.**, Pons-Salort, M., Messacar, K., Cook, C., Meyers, L., Farrar, J., Grenfell, B.T., 2021. Epidemiological dynamics of enterovirus D68 in the United States and implications for acute flaccid myelitis. *Science Translational Medicine*, 13(584): eabd2400.",
+        "bibtex": "@article{park2021epidemiological,\n  title = {{Epidemiological dynamics of enterovirus D68 in the United States and implications for acute flaccid myelitis}},\n  author = {Park, Sang Woo and Pons-Salort, Margarita and Messacar, Kevin and Cook, Camille and Meyers, Lindsay and Farrar, Jeremy and Grenfell, Bryan T},\n  journal = {Science Translational Medicine},\n  year = {2021},\n  volume = {13},\n  number = {584},\n  pages = {eabd2400},\n  doi = {10.1126/scitranslmed.abd2400}\n}"
+      },
+      {
+        "doi": "10.1073/pnas.2011548118",
+        "citation": "**Park, S.W.**, Sun, K., Champredon, D., Li, M., Bolker, B.M., Earn, D.J.D., Weitz, J.S., Grenfell, B.T. and Dushoff, J., 2020. Forward-looking serial intervals correctly link epidemic growth to reproduction numbers. *PNAS*, 118(2): e2011548118.",
+        "code": "https://github.com/parksw3/serial",
+        "bibtex": "@article{park2021forwardlooking,\n  title = {{Forward-looking serial intervals correctly link epidemic growth to reproduction numbers}},\n  author = {Park, Sang Woo and Sun, Kaiyuan and Champredon, David and Li, Michael and Bolker, Benjamin M and Earn, David J D and Weitz, Joshua S and Grenfell, Bryan T and Dushoff, Jonathan},\n  journal = {Proceedings of the National Academy of Sciences},\n  year = {2021},\n  volume = {118},\n  number = {2},\n  pages = {e2011548118},\n  doi = {10.1073/pnas.2011548118}\n}"
+      },
+      {
+        "doi": "10.1073/pnas.2009911117",
+        "citation": "Weitz, J.S., **Park, S.W.**, Eksin, C. and Dushoff, J., 2020. Awareness-driven behavior changes can shift the shape of epidemics away from peaks and toward plateaus, shoulders, and oscillations. *PNAS*, 117(51): 32764-32771.",
+        "code": "https://github.com/jsweitz/covid19-git-plateaus",
+        "bibtex": "@article{weitz2020awarenessdriven,\n  title = {{Awareness-driven behavior changes can shift the shape of epidemics away from peaks and toward plateaus, shoulders, and oscillations}},\n  author = {Weitz, Joshua S and Park, Sang Woo and Eksin, Ceyhun and Dushoff, Jonathan},\n  journal = {Proceedings of the National Academy of Sciences},\n  year = {2020},\n  volume = {117},\n  number = {51},\n  pages = {32764--32771},\n  doi = {10.1073/pnas.2009911117}\n}"
+      },
+      {
+        "doi": "10.1073/pnas.2013182117",
+        "citation": "Baker, R.E., **Park, S.W.**, Yang, W., Vecchi, G.A., Metcalf, C.J.E. and Grenfell, B.T., 2020. The impact of COVID-19 nonpharmaceutical interventions on the future dynamics of endemic infections. *PNAS*, 117(48): 30547-30553.",
+        "code": "https://github.com/rebaker64/NPIs",
+        "bibtex": "@article{baker2020the,\n  title = {{The impact of COVID-19 nonpharmaceutical interventions on the future dynamics of endemic infections}},\n  author = {Baker, Rachel E and Park, Sang Woo and Yang, Wenchang and Vecchi, Gabriel A and Metcalf, C Jessica E and Grenfell, Bryan T},\n  journal = {Proceedings of the National Academy of Sciences},\n  year = {2020},\n  volume = {117},\n  number = {48},\n  pages = {30547--30553},\n  doi = {10.1073/pnas.2013182117}\n}"
+      },
+      {
+        "doi": "10.3201/eid2611.201099",
+        "citation": "**Park, S.W.**, Sun, K., Viboud, C., Grenfell, B.T., and Dushoff, J., 2020. Potential Role of Social Distancing in Mitigating Spread of Coronavirus Disease, South Korea. *Emerging Infectious Diseases*, 26(11): 2697–2700.",
+        "code": "https://github.com/parksw3/Korea-analysis",
+        "bibtex": "@article{park2020potential,\n  title = {{Potential Role of Social Distancing in Mitigating Spread of Coronavirus Disease, South Korea}},\n  author = {Park, Sang Woo and Sun, Kaiyuan and Viboud, Cécile and Grenfell, Bryan T and Dushoff, Jonathan},\n  journal = {Emerging Infectious Diseases},\n  year = {2020},\n  volume = {26},\n  number = {11},\n  pages = {2697--2700},\n  doi = {10.3201/eid2611.201099}\n}"
+      },
+      {
+        "doi": "10.1126/science.abd1668",
+        "citation": "Metcalf, C.J.E., Morris, D.H., and **Park, S.W.**, 2020. Mathematical models to guide pandemic response. *Science*, 369(6502): 368-369.",
+        "bibtex": "@article{metcalf2020mathematical,\n  title = {{Mathematical models to guide pandemic response}},\n  author = {Metcalf, C Jessica E and Morris, Dylan H and Park, Sang Woo},\n  journal = {Science},\n  year = {2020},\n  volume = {369},\n  number = {6502},\n  pages = {368--369},\n  doi = {10.1126/science.abd1668}\n}"
+      },
+      {
+        "doi": "10.1098/rsif.2020.0144",
+        "citation": "**Park, S.W.**, Bolker, B.M., Champredon, D., Earn, D.J.D., Li, M., Weitz, J.S., Grenfell, B.T. and Dushoff, J., 2020. Reconciling early-outbreak estimates of the basic reproductive number and its uncertainty: framework and applications to the novel coronavirus (SARS-CoV-2) outbreak. *Journal of the Royal Society Interface*, 17: 20200144.",
+        "code": "https://github.com/parksw3/nCoV_framework",
+        "bibtex": "@article{park2020reconciling,\n  title = {{Reconciling early-outbreak estimates of the basic reproductive number and its uncertainty: framework and applications to the novel coronavirus (SARS-CoV-2) outbreak}},\n  author = {Park, Sang Woo and Bolker, Benjamin M and Champredon, David and Earn, David J D and Li, Michael and Weitz, Joshua S and Grenfell, Bryan T and Dushoff, Jonathan},\n  journal = {Journal of the Royal Society Interface},\n  year = {2020},\n  volume = {17},\n  number = {168},\n  pages = {20200144},\n  doi = {10.1098/rsif.2020.0144}\n}"
+      },
+      {
+        "doi": "10.1098/rsif.2019.0719",
+        "citation": "**Park, S.W.**, Champredon, D., and Dushoff, J., 2020. Inferring generation-interval distributions from contact-tracing data. *Journal of the Royal Society Interface*, 17(167): 20190719.",
+        "code": "https://github.com/parksw3/contact_trace",
+        "bibtex": "@article{park2020inferring,\n  title = {{Inferring generation-interval distributions from contact-tracing data}},\n  author = {Park, Sang Woo and Champredon, David and Dushoff, Jonathan},\n  journal = {Journal of the Royal Society Interface},\n  year = {2020},\n  volume = {17},\n  number = {167},\n  pages = {20190719},\n  doi = {10.1098/rsif.2019.0719}\n}"
+      },
+      {
+        "doi": "10.1038/s41591-020-0895-3",
+        "citation": "Weitz, J.S., Beckett, S.J., Coenen, A.R., Demory, D., Dominguez-Mirazo, M., Dushoff, J., Leung, C.-Y., Li, G., Măgălie, A., **Park, S.W.**, Rodriguez-Gonzalez, R., Shivam, S., and Zhao, C.Y., 2020. Modeling shield immunity to reduce COVID-19 epidemic spread. *Nature Medicine*, 26(6): 849-854.",
+        "code": "https://github.com/WeitzGroup/covid_shield_immunity",
+        "bibtex": "@article{weitz2020modeling,\n  title = {{Modeling shield immunity to reduce COVID-19 epidemic spread}},\n  author = {Weitz, Joshua S and Beckett, Stephen J and Coenen, Ashley R and Demory, David and Dominguez-Mirazo, Marian and Dushoff, Jonathan and Leung, Chung-Yin and Li, Guanlin and Măgălie, Andreea and Park, Sang Woo and Rodriguez-Gonzalez, Rogelio and Shivam, Shashwat and Zhao, Conan Y},\n  journal = {Nature Medicine},\n  year = {2020},\n  volume = {26},\n  number = {6},\n  pages = {849--854},\n  doi = {10.1038/s41591-020-0895-3}\n}"
+      },
+      {
+        "doi": "10.1016/j.epidem.2020.100392",
+        "citation": "**Park, S.W.**, Cornforth, D.M., Dushoff J., and Weitz J.S., 2020. The time scale of asymptomatic transmission affects estimates of epidemic potential in the COVID-19 outbreak. *Epidemics*, 31: 100392.",
+        "code": "https://github.com/mac-theobio/coronavirus_asymptomatic",
+        "bibtex": "@article{park2020the,\n  title = {{The time scale of asymptomatic transmission affects estimates of epidemic potential in the COVID-19 outbreak}},\n  author = {Park, Sang Woo and Cornforth, Daniel M and Dushoff, Jonathan and Weitz, Joshua S},\n  journal = {Epidemics},\n  year = {2020},\n  volume = {31},\n  pages = {100392},\n  doi = {10.1016/j.epidem.2020.100392}\n}"
+      },
+      {
+        "doi": "10.1007/s11538-020-00713-2",
+        "citation": "**Park, S.W.**, and Bolker, B.M., 2020. A note on observation processes in epidemic models. *Bulletin of Mathematical Biology*, 82(3): 1-8.",
+        "code": "https://github.com/parksw3/observation",
+        "bibtex": "@article{park2020a,\n  title = {{A Note on Observation Processes in Epidemic Models}},\n  author = {Park, Sang Woo and Bolker, Benjamin M},\n  journal = {Bulletin of Mathematical Biology},\n  year = {2020},\n  volume = {82},\n  number = {3},\n  pages = {37},\n  doi = {10.1007/s11538-020-00713-2}\n}"
+      },
+      {
+        "doi": "10.1016/j.epidem.2018.12.002",
+        "citation": "**Park, S.W.**, Champredon, D., Weitz, J.S., and Dushoff, J., 2019. A practical generation-interval-based approach to inferring the strength of epidemics from their speed. *Epidemics*, 27: 12-18.",
+        "bibtex": "@article{park2019a,\n  title = {{A practical generation-interval-based approach to inferring the strength of epidemics from their speed}},\n  author = {Park, Sang Woo and Champredon, David and Weitz, Joshua S and Dushoff, Jonathan},\n  journal = {Epidemics},\n  year = {2019},\n  volume = {27},\n  pages = {12--18},\n  doi = {10.1016/j.epidem.2018.12.002}\n}",
+        "code": "https://github.com/parksw3/Generation_distributions"
+      },
+      {
+        "doi": "10.1073/pnas.1809775115",
+        "citation": "**Park, S.W.**, Dushoff, J., Earn, D.J.D., Poinar, H., and Bolker, B.M., 2018. Human ectoparasite transmission of the plague during the Second Pandemic is only weakly supported by proposed mathematical models. *PNAS*, 115(34): E7892-E7893.",
+        "bibtex": "@article{park2018human,\n  title = {{Human ectoparasite transmission of the plague during the Second Pandemic is only weakly supported by proposed mathematical models}},\n  author = {Park, Sang Woo and Dushoff, Jonathan and Earn, David J D and Poinar, Hendrik and Bolker, Benjamin M},\n  journal = {Proceedings of the National Academy of Sciences},\n  year = {2018},\n  volume = {115},\n  number = {34},\n  pages = {E7892--E7893},\n  doi = {10.1073/pnas.1809775115}\n}"
+      },
+      {
+        "doi": "10.1371/journal.pcbi.1005453",
+        "citation": "**Park, S.W.**, and Bolker, B.M., 2017. Effects of contact structure on the transient evolution of HIV virulence. *PLoS Computational Biology*, 13(3): e1005453.",
+        "code": "https://github.com/bbolker/HIV_LHS",
+        "bibtex": "@article{park2017effects,\n  title = {{Effects of contact structure on the transient evolution of HIV virulence}},\n  author = {Park, Sang Woo and Bolker, Benjamin M},\n  journal = {PLOS Computational Biology},\n  year = {2017},\n  volume = {13},\n  number = {3},\n  pages = {e1005453},\n  doi = {10.1371/journal.pcbi.1005453}\n}"
+      },
+      {
+        "doi": "10.1136/sextrans-2016-052870",
+        "citation": "Rekart, M.L., Ndifon, W., Brunham, R.C., Dushoff, J., **Park, S.W.**, Rawart, S., and Cameron, C.E., 2017. A double-edged sword: does highly active antiretroviral therapy contribute to syphilis incidence by impairing immunity to Treponema pallidum?. *Sexually Transmitted Infections*, 93(5): 374-378.",
+        "bibtex": "@article{rekart2017a,\n  title = {{A double-edged sword: does highly active antiretroviral therapy contribute to syphilis incidence by impairing immunity to Treponema pallidum?}},\n  author = {Rekart, Michael L and Ndifon, Wilfred and Brunham, Robert C and Dushoff, Jonathan and Park, Sang Woo and Rawat, Sanjana and Cameron, Caroline E},\n  journal = {Sexually Transmitted Infections},\n  year = {2017},\n  volume = {93},\n  number = {5},\n  pages = {374--378},\n  doi = {10.1136/sextrans-2016-052870}\n}"
+      }
+    ]
+  }
+]
