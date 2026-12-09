@@ -2,5 +2,24 @@
     <h2 id="empirical-systems">Empirical systems</h2>
     <p>Applying theory to empirical systems lets us test our predictions and helps us understand patterns in the data. These applications can also inspire new theory. The map shows some of the systems we’ve explored so far. If you work on a system where these ideas might be useful, we’d love to hear from you.</p>
     {{- $map := resources.Get "maps/empirical-systems.html" | fingerprint }}
-    <iframe src="{{ $map.RelPermalink }}" title="Study locations and observation periods" loading="lazy"></iframe>
+    <iframe id="empirical-map" src="{{ $map.RelPermalink }}" title="Study locations and observation periods" loading="lazy"></iframe>
+    <script>
+        (() => {
+            const frame = document.getElementById('empirical-map');
+            let observer;
+            function fitMap() {
+                observer?.disconnect();
+                const content = frame.contentDocument?.querySelector('main');
+                if (!content) return;
+                const resize = () => {
+                    frame.style.height = Math.ceil(content.getBoundingClientRect().height) + 'px';
+                };
+                resize();
+                observer = new ResizeObserver(resize);
+                observer.observe(content, { box: 'border-box' });
+            }
+            frame.addEventListener('load', fitMap);
+            fitMap();
+        })();
+    </script>
 </section>

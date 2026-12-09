@@ -25,17 +25,17 @@
     line-height: 1.5;
 }
 
-/* Match the embedded map's viewBox and the time slider below it. */
+/* Reserve space until the map and its filters have rendered. */
 .home-empirical iframe {
     display: block;
     width: 100%;
-    height: calc(36cqw + 65px);
+    height: max(360px, calc(32cqw + 80px));
     border: 0;
 }
 
-@container (max-width: 560px) {
+@container (max-width: 680px) {
     .home-empirical iframe {
-        height: calc(45cqw + 59px);
+        height: calc(45cqw + 160px);
     }
 }
 
