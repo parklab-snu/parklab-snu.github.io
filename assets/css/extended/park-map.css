@@ -3,7 +3,6 @@
 .map-title { margin-bottom: 1rem; }
 .map-title p {
     color: var(--text);
-    max-width: 86ch;
     margin-top: .85rem;
     line-height: 1.5;
     text-wrap: pretty;

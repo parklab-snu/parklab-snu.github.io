@@ -4,7 +4,7 @@ This repository contains the code for maintaining the Park Lab website. The temp
 
 ## Updating the homepage
 
-- Edit the introduction, research questions, and figure filenames in `content/research/_index.md`. The order follows the Research page headings. In `data/home_figures.yaml`, each filename has its caption, alt text, finding, and DOI. Set `featured: true` on the figure to show initially.
+- Edit the introduction, research questions, and figure filenames in `content/research/_index.md`. The order follows the Research page headings. In `data/home_figures.yaml`, each filename has its caption, alt text, paper title, journal, year, and DOI. Set `featured: true` on the figure to show initially.
 - Add News entries at the top of the relevant year in `content/news/_index.md`. Start each paragraph with a bold date such as `**2026.11**`. The homepage shows the first four entries in page order, including their links.
 - Edit study locations and periods in `assets/maps/empirical-systems.json`. Each record refers to a key in `places`. Its start date is inclusive and its `until` date is exclusive. The system picker is generated automatically from `system`, or from the `systems` array when several descriptions share one filter.
 

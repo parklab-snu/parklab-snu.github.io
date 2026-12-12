@@ -25,10 +25,7 @@
 
 <section class="research" id="research" aria-labelledby="home-themes-title">
     <div class="questions">
-        <div class="bar">
-            <h2 id="home-themes-title">{{ .Title }}</h2>
-            <a class="action" href="{{ .RelPermalink }}">All research</a>
-        </div>
+        <h2 id="home-themes-title">{{ .Title }}</h2>
         <div id="questions">
             {{ range $i, $theme := $themes }}
             <div class="row" id="row-{{ $i }}">
@@ -44,12 +41,9 @@
     <div id="figures" aria-live="polite" aria-atomic="true">
         {{ range $i, $theme := $themes }}
         <article class="example{{ if .notes.years }} heat{{ end }}" id="fig-{{ $i }}" aria-labelledby="q-{{ $i }}"{{ if ne $featured $i }} hidden{{ end }}>
-            <div class="bar fig-bar">
-                <h3>{{ .notes.title }}</h3>
-                <a href="{{ .image.RelPermalink }}" class="action external expand" data-i="{{ $i }}">Full figure</a>
-            </div>
+            <h3>{{ .notes.title }}</h3>
             <figure>
-                <a href="{{ .image.RelPermalink }}" class="graph expand" data-i="{{ $i }}" aria-label="Enlarge {{ .notes.title }}">
+                <a href="{{ .image.RelPermalink }}" class="graph" aria-label="Enlarge {{ .notes.title }}">
                     <span class="plot">
                         <img id="img-{{ $i }}" src="{{ .image.RelPermalink }}" alt="{{ .notes.alt }}"
                              width="{{ .image.Width }}" height="{{ .image.Height }}" decoding="async"{{ if ne $featured $i }} loading="lazy"{{ end }}>
@@ -59,15 +53,18 @@
                     {{ end }}
                 </a>
                 <figcaption>
-                    {{ .notes.caption }}
-                    {{ if .notes.years }}<span class="key">Relative cases <span>0</span><i></i>1</span>{{ end }}
+                    <p class="figure-description">
+                        {{ .notes.caption }}
+                        {{ if .notes.years }}<span class="key">Relative cases <span>0</span><i></i>1</span>{{ end }}
+                    </p>
+                    <p class="figure-paper-title">{{ .notes.paper_title }}</p>
+                    <p class="figure-source">
+                        <cite>{{ .notes.journal }}</cite> ({{ .notes.year }}) ·
+                        <a class="figure-paper" href="https://doi.org/{{ .notes.doi }}" rel="noopener noreferrer" target="_blank">Paper</a> ·
+                        <a href="{{ .url }}">Research details</a>
+                    </p>
                 </figcaption>
             </figure>
-            <div class="finding">
-                <p>{{ .notes.finding }}</p>
-                <a class="action external" href="https://doi.org/{{ .notes.doi }}" rel="noopener noreferrer" target="_blank">Read the study</a>
-            </div>
-            <a class="theme-more" href="{{ .url }}">Explore this research</a>
         </article>
         {{ end }}
     </div>
@@ -82,7 +79,7 @@
     <div class="view-img" tabindex="0"><img id="full" alt=""></div>
     <div class="view-bottom">
         <span id="view-caption"></span>
-        <a class="action external" id="fig-study" rel="noopener noreferrer" target="_blank">Read the study</a>
+        <a id="fig-study" rel="noopener noreferrer" target="_blank">Paper</a>
     </div>
 </dialog>
 {{ $script := resources.Get "js/home-research.js" | minify | fingerprint }}

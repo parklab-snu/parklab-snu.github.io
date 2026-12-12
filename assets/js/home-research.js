@@ -78,15 +78,15 @@
         box.scrollTop = enlarged ? box.scrollHeight * fy - box.clientHeight / 2 : 0;
     }
 
-    section.querySelectorAll('.expand').forEach(link => {
+    panels.forEach(panel => {
+        const link = panel.querySelector('.graph');
         link.setAttribute('aria-haspopup', 'dialog');
         enhanceLink(link, () => {
-            const panel = panels[link.dataset.i];
             image.src = link.href;
             image.alt = panel.querySelector('img').alt;
             byId('viewer-title').textContent = panel.querySelector('h3').textContent;
-            byId('view-caption').textContent = panel.querySelector('.finding p').textContent;
-            byId('fig-study').href = panel.querySelector('.finding a').href;
+            byId('view-caption').textContent = panel.querySelector('.figure-paper-title').textContent;
+            byId('fig-study').href = panel.querySelector('.figure-paper').href;
             viewer.showModal();
             zoom(false);
         });

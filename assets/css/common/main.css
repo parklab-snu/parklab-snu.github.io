@@ -50,8 +50,16 @@ a:hover, button.action:hover { color: var(--accent-hover); text-decoration: unde
 
 .bar, .action { display: flex; align-items: center; }
 .bar { justify-content: space-between; padding-bottom: 0.5rem; gap: 0.4rem; }
-.action, .theme-more { color: var(--accent); font-size: 0.9rem; line-height: 1.3; font-weight: 500; }
-.action { gap: 0.35rem; min-height: 2.5rem; white-space: nowrap; flex: none; }
+.action {
+    color: var(--accent);
+    font-size: 0.9rem;
+    line-height: 1.3;
+    font-weight: 500;
+    gap: 0.35rem;
+    min-height: 2.5rem;
+    white-space: nowrap;
+    flex: none;
+}
 .action::after {
     content: "";
     width: 1rem;
