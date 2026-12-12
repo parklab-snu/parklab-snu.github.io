@@ -9,7 +9,7 @@ body {
 .wrapper {
     display: flex;
     flex-direction: column;
-    width: calc(100% - 2 * var(--gutter));
+    width: calc(100% - 2 * var(--gap));
     max-width: var(--main-width);
     min-height: 100vh;
     min-height: 100svh;
@@ -25,7 +25,7 @@ h1, h2, h3 {
     text-wrap: balance;
 }
 h1 { font-size: var(--h1size); line-height: 1.1; letter-spacing: -0.025em; }
-h3 { font-size: 1.45rem; }
+h3 { font-size: 1.1875rem; }
 strong { font-weight: 600; }
 button, input, select { font: inherit; color: inherit; }
 button:disabled { cursor: default; }
@@ -49,13 +49,13 @@ a:hover, button.action:hover { color: var(--accent-hover); text-decoration: unde
 .skip:focus { position: absolute; left: 1rem; top: 1rem; z-index: 12; background: white; padding: 0.75rem; }
 
 .bar, .action { display: flex; align-items: center; }
-.bar { justify-content: space-between; min-height: 3.625rem; padding-bottom: 0.85rem; gap: 0.4rem; }
-.action, .theme-more { color: var(--accent); font-size: 0.975rem; line-height: 1.3; font-weight: 500; }
-.action { gap: 0.55rem; min-height: 2.5rem; white-space: nowrap; flex: none; }
+.bar { justify-content: space-between; padding-bottom: 0.5rem; gap: 0.4rem; }
+.action, .theme-more { color: var(--accent); font-size: 0.9rem; line-height: 1.3; font-weight: 500; }
+.action { gap: 0.35rem; min-height: 2.5rem; white-space: nowrap; flex: none; }
 .action::after {
     content: "";
-    width: 1.1rem;
-    height: 1.1rem;
+    width: 1rem;
+    height: 1rem;
     flex: none;
     background: currentColor;
     -webkit-mask: var(--arrow) center/contain no-repeat;
@@ -63,29 +63,10 @@ a:hover, button.action:hover { color: var(--accent-hover); text-decoration: unde
 }
 .external::after { transform: rotate(-45deg); }
 
-@media (max-width: 74rem) {
-    .bar h2 { font-size: 1.85rem; }
-}
-@media (max-width: 67rem) {
-    .wrapper { width: calc(100% - 4.5rem); }
-    .bar { min-height: 3.4rem; }
-    .bar h2 { font-size: 1.7rem; }
-    .action { font-size: 0.935rem; gap: 0.4rem; }
-}
-@media (max-width: 57rem) {
-    .wrapper { width: calc(100% - 3.25rem); }
-    .bar h2 { font-size: 1.52rem; }
-    .bar h3 { font-size: 1.4rem; }
-    .bar .action { font-size: 0.87rem; gap: 0.24rem; }
-}
 @media (max-width: 47rem) {
-    .wrapper { width: calc(100% - 2.5rem); max-width: 36rem; }
-    .bar { min-height: 3.25rem; padding-bottom: 0.75rem; }
-    .bar h2 { font-size: clamp(1.45rem, 6.9vw, 1.85rem); letter-spacing: -0.022em; }
-    .bar .action { font-size: 0.9rem; gap: 0.34rem; }
+    .wrapper { max-width: 36rem; }
 }
 @media (max-width: 24.2rem) {
-    .wrapper { width: calc(100% - 2rem); }
     .bar h2 { font-size: 1.34rem; }
     .bar .action { font-size: 0.82rem; gap: 0.24rem; }
 }

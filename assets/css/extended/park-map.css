@@ -1,13 +1,11 @@
 /* The controls inherit the same type and colors as the other homepage sections. */
-#empirical-systems { padding-top: 2.6rem; border-top: 1px solid var(--ink); }
-.map-title { display: block; margin-bottom: 1.35rem; }
-.map-title h2 { font-size: clamp(2rem,3.2vw,2.57rem); letter-spacing: -.025em; }
+#empirical-systems { padding-top: 1rem; }
+.map-title { margin-bottom: 1rem; }
 .map-title p {
-    font-size: 1.0625rem;
     color: var(--text);
     max-width: 86ch;
     margin-top: .85rem;
-    line-height: 1.52;
+    line-height: 1.5;
     text-wrap: pretty;
 }
 #filters, .map-search { display: flex; align-items: center; }
@@ -436,7 +434,6 @@
 @media (max-width: 67rem) {
     .map-footer { align-items: start; }
     .study-meta { display: grid; }
-    .map-title p { font-size: 1rem; }
     #filters { gap: 1.1rem; }
     .map-search { width: 13.6rem; }
 }
@@ -452,9 +449,7 @@
 }
 
 @media (max-width: 47rem) {
-    #empirical-systems { border-top: 0; padding-top: 0; }
-    .map-title { display: block; margin-bottom: 1.2rem; }
-    .map-title p { margin-top: .85rem; }
+    #empirical-systems { padding-top: 0; }
     #filters { gap: .65rem; }
     #system-picker { flex: 0 1 41.5%; }
     #system-button { padding-inline: .64rem .78rem; gap: .42rem; }

@@ -1,10 +1,8 @@
 {{- /* Use the same intro, headings, questions and images as the Research page. */ -}}
 {{ with .Params.homeIntro }}
-    {{ $sentences := split . ". " }}
-    {{ $lead := index $sentences 0 }}
     <section class="intro" aria-label="About the lab">
-        <h1>{{ replace $lead " and " " <em>and</em> " 1 | safeHTML }}{{ if gt (len $sentences) 1 }}.{{ end }}</h1>
-        {{ with after 1 $sentences }}<p>{{ delimit . ". " }}</p>{{ end }}
+        <h1 class="sr">{{ site.Title }}</h1>
+        <p>{{ . }}</p>
     </section>
 {{ end }}
 

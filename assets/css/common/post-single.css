@@ -27,9 +27,7 @@
 
 /* Align page titles on the same baseline, including pages with an adjacent action. */
 :is(.post-content > h1, .research-header, .papers-heading, .page-header) {
-    margin: clamp(1.65rem, 3.8vw, 3rem) 0 clamp(1.5rem, 3.1vw, 2.25rem);
-    padding-bottom: 1.25rem;
-    border-bottom: 1px solid var(--line);
+    margin: clamp(1.5rem, 4vw, 2.5rem) 0 clamp(1.25rem, 3vw, 2rem);
 }
 
 .post-content {
@@ -39,8 +37,8 @@
     overflow-wrap: break-word;
 }
 
-.post-content h2 { margin: 2.3rem 0 1.05rem; }
-.post-content h3 { margin: 1.65rem 0 0.85rem; }
+.post-content h2 { margin: 2rem 0 1rem; }
+.post-content h3 { margin: 1.5rem 0 0.85rem; }
 .post-content :is(h4,h5,h6) { margin: 1.5rem 0 1rem; color: var(--muted); font-size: 1rem; }
 .post-content > h1 + h2 { margin-top: 0; }
 .text-page > :is(p, ol, ul), .people-directory > ul:not(.people-grid) { max-width: 73ch; }

@@ -22,7 +22,7 @@
 
 .paper-search input {
     width: 100%;
-    padding: 0.7rem 0.85rem;
+    padding: 0.625rem 0.75rem;
     font-size: 1rem;
     color: var(--primary);
     background: var(--entry);
@@ -42,7 +42,7 @@
 }
 
 .paper-entry {
-    padding: 1.25rem 0;
+    padding: 0.625rem 0;
     border-top: 1px solid var(--line);
 }
 

@@ -37,7 +37,6 @@ menu:
 params:
     description: "Park Lab @ Seoul National University"
     author: Sang Woo Park
-    affiliation: Seoul National University
     DateFormat: "January 2006"
     defaultTheme: light
     hideFooter: false

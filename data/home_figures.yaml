@@ -5,6 +5,7 @@ figure_coexistence.png:
   caption: Each point compares two pathogens. The white region shows where each can invade when rare.
   finding: Mutual invasion alone does not guarantee coexistence.
   doi: 10.1126/science.adq0072
+  featured: true
 
 figure_collect.jpg:
   title: Behavior and COVID-19
@@ -19,7 +20,6 @@ figure_rsv.png:
   caption: Each row is one of Japan’s 47 prefectures.
   finding: RSV peaks shifted earlier in the year.
   doi: 10.1038/s41467-025-66184-y
-  featured: true
   years: [2013, 2014, 2015, 2016, 2017, 2018, 2019]
 
 figure_sero.png:

@@ -5,7 +5,7 @@
     const questions = Array.from(section.querySelectorAll('.question'));
     const panels = questions.map(link => byId(link.getAttribute('aria-controls')));
     const featured = panels.findIndex(panel => !panel.hidden);
-    let selected = narrow.matches ? -1 : featured;
+    let selected = featured;
 
     function show(index) {
         selected = index;

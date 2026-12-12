@@ -10,11 +10,10 @@
     --paper: #fefefc;
     --serif: Charter, "Bitstream Charter", "Sitka Text", Georgia, "Times New Roman", serif;
     --sans: "Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-    --main-width: 70rem;
-    --gutter: clamp(1.25rem, 5.55vw, 5rem);
-    --content-gap: 1.2rem;
-    --gap: clamp(2.2rem, 5.6vw, 4.5rem);
-    --section-size: clamp(1.6rem, 2.65vw, 2rem);
+    --main-width: 56rem;
+    --content-gap: 1.25rem;
+    --gap: 1.5rem;
+    --section-size: 1.5rem;
     --arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M1 10H18M11 3L18 10L11 17' stroke='black' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.65' fill='none'/%3E%3C/svg%3E");
 
     /* Keep PaperMod components on the same palette and type scale. */
@@ -31,16 +30,20 @@
     --darkcolor: var(--accent);
     --lightcolor: var(--tint);
     --radius: 5px;
-    --header-height: 5.6rem;
-    --footer-height: 5rem;
+    --header-height: 2.75rem;
+    --footer-height: 4.375rem;
     --semibold: 500;
     --homesize: 1rem;
-    --textsize: clamp(1.025rem, 1.45vw, 1.1rem);
-    --h1size: clamp(2.2rem, 4vw, 3rem);
-    --entrysize: 1rem;
+    --textsize: 1.0625rem;
+    --h1size: clamp(2rem, 5vw, 2.5rem);
+    --entrysize: 0.9375rem;
     --headersize: 1rem;
-    --footersize: 0.93rem;
-    --lineheight: 1.6;
+    --footersize: 0.8125rem;
+    --lineheight: 1.5;
     --lineclamp: 8;
     --marginleft: 0;
+}
+
+@media (max-width: 47rem) {
+    :root { --textsize: 1rem; }
 }

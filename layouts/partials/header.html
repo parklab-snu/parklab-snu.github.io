@@ -1,13 +1,13 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="mast">
-    <a class="brand" href="{{ "" | relLangURL }}" accesskey="h"{{ if .IsHome }} aria-current="page"{{ end }}>{{ site.Title }}</a>
-    {{ with site.Params.affiliation }}<span class="affiliation">{{ . }}</span>{{ end }}
+    <a class="brand" href="{{ "" | relLangURL }}" accesskey="h"{{ if .IsHome }} aria-current="page"{{ end }}>
+        <img src="{{ "favicon.ico" | relURL }}" width="18" height="18" alt="">
+        {{ site.Title }}
+    </a>
     {{ range where site.Menus.main "Name" "Join us" }}
         <a class="mobile-join" href="{{ .URL | relLangURL }}"{{ if eq $.RelPermalink (.URL | relLangURL) }} aria-current="page"{{ end }}>{{ .Name }}</a>
     {{ end }}
-    <button type="button" id="menu-btn" aria-controls="main-nav" aria-expanded="false" hidden>
-        Menu <span aria-hidden="true"></span>
-    </button>
+    <button type="button" id="menu-btn" aria-controls="main-nav" aria-expanded="false" hidden>Menu</button>
     <nav id="main-nav" aria-label="Lab navigation">
         {{ range site.Menus.main }}
             <a href="{{ .URL | relLangURL }}"{{ if eq .Name "Join us" }} class="join"{{ end }}{{ if eq $.RelPermalink (.URL | relLangURL) }} aria-current="page"{{ end }}>{{ .Name }}</a>

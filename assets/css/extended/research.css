@@ -1,7 +1,7 @@
 .research-layout {
     display: grid;
-    grid-template-columns: clamp(11.5rem, 19vw, 14.25rem) minmax(0, 1fr);
-    gap: clamp(1.5rem, 3.6vw, 3rem);
+    grid-template-columns: 11.5rem minmax(0, 1fr);
+    gap: 1.5rem;
 }
 
 .research-sidebar {
@@ -78,7 +78,6 @@
 
 .research-content {
     container-type: inline-size;
-    line-height: 1.6;
 }
 
 .research-content > p {

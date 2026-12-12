@@ -3,8 +3,8 @@ body .footer {
     align-items: center;
     flex-wrap: wrap;
     gap: 0.4rem;
-    margin-top: 3.35rem;
-    padding: 1.8rem 0 2.7rem;
+    margin-top: 2rem;
+    padding: 1.25rem 0 1.5rem;
     border-top: 1px solid var(--ink);
     color: var(--muted);
     font-size: var(--footersize);
@@ -19,6 +19,6 @@ body .footer {
 }
 
 @media (max-width: 47rem) {
-    body .footer { margin-top: 2.4rem; padding-block: 1.5rem; gap: 0.32rem; font-size: 0.88rem; }
+    body .footer { gap: 0.32rem; }
     .footer-links { width: 100%; margin-bottom: 0.5rem; }
 }
