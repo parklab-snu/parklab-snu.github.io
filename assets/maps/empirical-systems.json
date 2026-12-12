@@ -1,0 +1,481 @@
+{
+  "places": {
+    "ca": {
+      "name": "Canada",
+      "lon": -103.0,
+      "lat": 58.0
+    },
+    "us": {
+      "name": "United States",
+      "lon": -102.0,
+      "lat": 38.0
+    },
+    "ia": {
+      "name": "Iowa City",
+      "lon": -91.53,
+      "lat": 41.66
+    },
+    "hk": {
+      "name": "Hong Kong",
+      "lon": 114.17,
+      "lat": 22.32
+    },
+    "kr": {
+      "name": "South Korea",
+      "lon": 128.0,
+      "lat": 36.4
+    },
+    "jp": {
+      "name": "Japan",
+      "lon": 138.0,
+      "lat": 37.4
+    },
+    "nl": {
+      "name": "Netherlands",
+      "lon": 5.3,
+      "lat": 52.1
+    },
+    "aurora": {
+      "name": "Aurora, Colorado",
+      "lon": -104.837,
+      "lat": 39.745
+    },
+    "chapel": {
+      "name": "Chapel Hill, North Carolina",
+      "lon": -79.052,
+      "lat": 35.905
+    },
+    "nyc": {
+      "name": "New York City",
+      "lon": -73.956,
+      "lat": 40.765
+    },
+    "pu": {
+      "name": "Princeton University, New Jersey",
+      "lon": -74.659,
+      "lat": 40.349
+    },
+    "cn": {
+      "name": "Mainland China (outside Hubei)",
+      "lon": 104.2,
+      "lat": 35.85
+    },
+    "parris": {
+      "name": "Parris Island, South Carolina",
+      "lon": -80.69,
+      "lat": 32.34
+    },
+    "state-ca": {
+      "name": "California, United States",
+      "lat": 36.5341,
+      "lon": -119.773
+    },
+    "state-co": {
+      "name": "Colorado, United States",
+      "lat": 38.6777,
+      "lon": -105.513
+    },
+    "state-ct": {
+      "name": "Connecticut, United States",
+      "lat": 41.5928,
+      "lon": -72.3573
+    },
+    "state-fl": {
+      "name": "Florida, United States",
+      "lat": 27.8744,
+      "lon": -81.685
+    },
+    "state-ga": {
+      "name": "Georgia, United States",
+      "lat": 32.3329,
+      "lon": -83.3736
+    },
+    "state-in": {
+      "name": "Indiana, United States",
+      "lat": 40.0495,
+      "lon": -86.0808
+    },
+    "state-la": {
+      "name": "Louisiana, United States",
+      "lat": 30.6181,
+      "lon": -92.2724
+    },
+    "state-ma": {
+      "name": "Massachusetts, United States",
+      "lat": 42.3645,
+      "lon": -71.58
+    },
+    "state-md": {
+      "name": "Maryland, United States",
+      "lat": 39.2778,
+      "lon": -76.6459
+    },
+    "state-mi": {
+      "name": "Michigan, United States",
+      "lat": 43.1361,
+      "lon": -84.687
+    },
+    "state-mn": {
+      "name": "Minnesota, United States",
+      "lat": 46.3943,
+      "lon": -94.6043
+    },
+    "state-nc": {
+      "name": "North Carolina, United States",
+      "lat": 35.4195,
+      "lon": -78.4686
+    },
+    "state-nj": {
+      "name": "New Jersey, United States",
+      "lat": 39.9637,
+      "lon": -74.2336
+    },
+    "state-ny": {
+      "name": "New York, United States",
+      "lat": 43.1361,
+      "lon": -75.1449
+    },
+    "state-pa": {
+      "name": "Pennsylvania, United States",
+      "lat": 40.9069,
+      "lon": -77.45
+    },
+    "state-va": {
+      "name": "Virginia, United States",
+      "lat": 37.563,
+      "lon": -78.2005
+    },
+    "state-wa": {
+      "name": "Washington, United States",
+      "lat": 47.4231,
+      "lon": -119.746
+    }
+  },
+  "studies": [
+    {
+      "id": "res",
+      "short": "Pathogen resilience",
+      "doi": "10.1073/pnas.2517518122",
+      "records": [
+        {
+          "place": "ca",
+          "label": "Aug 2013 – Jun 2024",
+          "start": "2013-08-01",
+          "until": "2024-07-01"
+        },
+        {
+          "place": "us",
+          "label": "Jan 2014 – Oct 2024",
+          "start": "2014-01-01",
+          "until": "2024-11-01"
+        },
+        {
+          "place": "hk",
+          "label": "Jan 2014 – Nov 2024",
+          "start": "2014-01-01",
+          "until": "2024-12-01"
+        },
+        {
+          "place": "kr",
+          "label": "Week 22, 2015 – week 45, 2024",
+          "start": "2015-05-25",
+          "until": "2024-11-11"
+        }
+      ],
+      "system": "RSV",
+      "topic": "Pathogen resilience after pandemic disruptions",
+      "color": "#426e5c",
+      "title": "Susceptible host dynamics explain pathogen resilience to perturbations"
+    },
+    {
+      "id": "rsv",
+      "short": "RSV seasonality",
+      "doi": "10.1038/s41467-025-66184-y",
+      "records": [
+        {
+          "place": "jp",
+          "label": "Reporting years 2013 – 2023",
+          "start": "2013-01-01",
+          "until": "2024-01-01"
+        }
+      ],
+      "system": "RSV",
+      "topic": "Climate, childhood mixing and RSV seasonality",
+      "color": "#52729b",
+      "title": "Interplay between climate and childhood mixing can explain a sudden shift in RSV seasonality in Japan"
+    },
+    {
+      "id": "mumps",
+      "short": "Campus mumps",
+      "doi": "10.1073/pnas.2403808121",
+      "records": [
+        {
+          "place": "ia",
+          "label": "24 Aug 2015 – 13 May 2016",
+          "start": "2015-08-24",
+          "until": "2016-05-14"
+        }
+      ],
+      "system": "Mumps",
+      "topic": "A third MMR dose during a campus outbreak",
+      "color": "#88648a",
+      "title": "Modeling the population-level impact of a third dose of MMR vaccine on a mumps outbreak at the University of Iowa"
+    },
+    {
+      "id": "pert",
+      "short": "Pertussis asynchrony",
+      "doi": "10.1098/rsif.2026.0205",
+      "records": [
+        {
+          "place": "kr",
+          "label": "Week 1, 2024 – week 44, 2025",
+          "start": "2024-01-01",
+          "until": "2025-11-03"
+        }
+      ],
+      "system": "Pertussis",
+      "topic": "Regional differences in outbreak timing",
+      "color": "#967333",
+      "title": "Delayed introduction, transmission variation and susceptible dynamics explain spatial asynchrony during Republic of Korea's large pertussis outbreak"
+    },
+    {
+      "id": "omicron",
+      "systems": [
+        "SARS-CoV-2"
+      ],
+      "doi": "10.1073/pnas.2221887120",
+      "records": [
+        {
+          "place": "nl",
+          "label": "29 Nov 2021 – 30 Jan 2022",
+          "start": "2021-11-29",
+          "until": "2022-01-31"
+        }
+      ],
+      "system": "SARS-CoV-2 (Delta and Omicron)",
+      "topic": "Incubation periods and generation intervals",
+      "color": "#357a80",
+      "title": "Inferring the differences in incubation-period and generation-interval distributions of the Delta and Omicron variants of SARS-CoV-2"
+    },
+    {
+      "id": "evd68",
+      "system": "Enterovirus D68",
+      "topic": "EV-D68 immunity in children after the pandemic",
+      "color": "#a2465d",
+      "doi": "10.1016/S1473-3099(25)00349-4",
+      "records": [
+        {
+          "place": "aurora",
+          "start": "2022-01-01",
+          "until": "2023-07-01",
+          "label": "Cohort follow-up · Jan 2022 – Jun 2023"
+        },
+        {
+          "place": "chapel",
+          "start": "2022-01-01",
+          "until": "2023-07-01",
+          "label": "Cohort follow-up · Jan 2022 – Jun 2023"
+        },
+        {
+          "place": "nyc",
+          "start": "2022-01-01",
+          "until": "2023-07-01",
+          "label": "Cohort follow-up · Jan 2022 – Jun 2023"
+        }
+      ],
+      "title": "Dynamics of endemic virus re-emergence in children in the USA following the COVID-19 pandemic (2022-23): a prospective, multicentre, longitudinal, immunoepidemiological surveillance study"
+    },
+    {
+      "id": "campus",
+      "system": "SARS-CoV-2",
+      "topic": "Campus and community transmission",
+      "color": "#4a6d95",
+      "doi": "10.1093/pnasnexus/pgad201",
+      "records": [
+        {
+          "place": "pu",
+          "start": "2020-08-24",
+          "until": "2022-03-19",
+          "label": "Four semesters · Aug 2020 – Mar 2022",
+          "periods": [
+            [
+              "2020-08-24",
+              "2021-01-02"
+            ],
+            [
+              "2021-01-16",
+              "2021-05-15"
+            ],
+            [
+              "2021-08-14",
+              "2022-01-01"
+            ],
+            [
+              "2022-01-01",
+              "2022-03-19"
+            ]
+          ]
+        }
+      ],
+      "title": "Relative role of community transmission and campus contagion in driving the spread of SARS-CoV-2: Lessons from Princeton University"
+    },
+    {
+      "id": "forward",
+      "system": "SARS-CoV-2",
+      "topic": "Forward serial intervals and epidemic growth",
+      "color": "#896987",
+      "doi": "10.1073/pnas.2011548118",
+      "records": [
+        {
+          "place": "cn",
+          "start": "2020-01-21",
+          "until": "2020-02-09",
+          "label": "Reports · 21 Jan – 8 Feb 2020"
+        }
+      ],
+      "title": "Forward-looking serial intervals correctly link epidemic growth to reproduction numbers"
+    },
+    {
+      "id": "marine-recruits",
+      "systems": [
+        "SARS-CoV-2"
+      ],
+      "system": "SARS-CoV-2 in U.S. Marine recruits",
+      "topic": "Transmission during Marine recruit training",
+      "doi": "10.1097/EDE.0000000000001523",
+      "color": "#746b54",
+      "records": [
+        {
+          "place": "parris",
+          "start": "2020-05-25",
+          "until": "2020-11-06",
+          "label": "Recruit follow-up · 25 May – 5 Nov 2020"
+        }
+      ],
+      "title": "SARS-CoV-2 Outbreak Dynamics in an Isolated US Military Recruit Training Center With Rigorous Prevention Measures"
+    },
+    {
+      "id": "awareness",
+      "systems": [
+        "SARS-CoV-2"
+      ],
+      "system": "COVID-19 mortality",
+      "topic": "Awareness and the shape of epidemics",
+      "doi": "10.1073/pnas.2009911117",
+      "color": "#746b54",
+      "note": "Figure 1. Statewide deaths, from the first positive daily report in the study data through the analysis cutoff.",
+      "records": [
+        {
+          "place": "state-ca",
+          "start": "2020-03-12",
+          "until": "2020-06-08",
+          "label": "12 Mar – 7 Jun 2020"
+        },
+        {
+          "place": "state-co",
+          "start": "2020-03-14",
+          "until": "2020-06-08",
+          "label": "14 Mar – 7 Jun 2020"
+        },
+        {
+          "place": "state-ct",
+          "start": "2020-03-19",
+          "until": "2020-06-08",
+          "label": "19 Mar – 7 Jun 2020"
+        },
+        {
+          "place": "state-fl",
+          "start": "2020-03-11",
+          "until": "2020-06-08",
+          "label": "11 Mar – 7 Jun 2020"
+        },
+        {
+          "place": "state-ga",
+          "start": "2020-03-13",
+          "until": "2020-06-08",
+          "label": "13 Mar – 7 Jun 2020"
+        },
+        {
+          "place": "state-in",
+          "start": "2020-03-16",
+          "until": "2020-06-08",
+          "label": "16 Mar – 7 Jun 2020"
+        },
+        {
+          "place": "state-la",
+          "start": "2020-03-15",
+          "until": "2020-06-08",
+          "label": "15 Mar – 7 Jun 2020"
+        },
+        {
+          "place": "state-ma",
+          "start": "2020-03-18",
+          "until": "2020-06-08",
+          "label": "18 Mar – 7 Jun 2020"
+        },
+        {
+          "place": "state-md",
+          "start": "2020-03-18",
+          "until": "2020-06-08",
+          "label": "18 Mar – 7 Jun 2020"
+        },
+        {
+          "place": "state-mi",
+          "start": "2020-03-19",
+          "until": "2020-06-08",
+          "label": "19 Mar – 7 Jun 2020"
+        },
+        {
+          "place": "state-mn",
+          "start": "2020-03-21",
+          "until": "2020-06-08",
+          "label": "21 Mar – 7 Jun 2020"
+        },
+        {
+          "place": "state-nc",
+          "start": "2020-03-25",
+          "until": "2020-06-08",
+          "label": "25 Mar – 7 Jun 2020"
+        },
+        {
+          "place": "state-nj",
+          "start": "2020-03-11",
+          "until": "2020-06-08",
+          "label": "11 Mar – 7 Jun 2020"
+        },
+        {
+          "place": "state-ny",
+          "start": "2020-03-15",
+          "until": "2020-06-08",
+          "label": "15 Mar – 7 Jun 2020"
+        },
+        {
+          "place": "state-pa",
+          "start": "2020-03-18",
+          "until": "2020-06-08",
+          "label": "18 Mar – 7 Jun 2020"
+        },
+        {
+          "place": "state-va",
+          "start": "2020-03-15",
+          "until": "2020-06-08",
+          "label": "15 Mar – 7 Jun 2020"
+        },
+        {
+          "place": "state-wa",
+          "start": "2020-02-26",
+          "until": "2020-06-08",
+          "label": "26 Feb – 7 Jun 2020"
+        }
+      ],
+      "title": "Awareness-driven behavior changes can shift the shape of epidemics away from peaks and toward plateaus, shoulders, and oscillations"
+    }
+  ],
+  "sources": {
+    "marine-recruits": "https://doi.org/10.1097/EDE.0000000000001523",
+    "awareness": [
+      "https://doi.org/10.1073/pnas.2009911117",
+      "https://github.com/jsweitz/covid19-git-plateaus/tree/master/deaths"
+    ]
+  }
+}

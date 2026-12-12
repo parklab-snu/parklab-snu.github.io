@@ -3,7 +3,7 @@
     align-items: baseline;
     flex-wrap: wrap;
     gap: 0.25rem 1rem;
-    margin: 40px 0 32px;
+    justify-content: space-between;
 }
 
 .post-content .papers-heading h1 {
@@ -16,13 +16,14 @@
 
 .paper-search label {
     display: block;
-    margin-bottom: 6px;
+    margin-bottom: 0.45rem;
     font-weight: var(--semibold);
 }
 
 .paper-search input {
     width: 100%;
-    padding: 10px 12px;
+    padding: 0.7rem 0.85rem;
+    font-size: 1rem;
     color: var(--primary);
     background: var(--entry);
     border: 1px solid var(--gray);
@@ -41,7 +42,8 @@
 }
 
 .paper-entry {
-    margin: 0 0 1.25rem;
+    padding: 1.25rem 0;
+    border-top: 1px solid var(--line);
 }
 
 .paper-entry[hidden],
@@ -50,7 +52,8 @@
 }
 
 .paper-citation p {
-    margin-bottom: 0.2rem;
+    margin-bottom: 0.3rem;
+    max-width: 84ch;
 }
 
 .paper-actions {
@@ -69,7 +72,8 @@
 .paper-actions > a {
     grid-row: 1;
     padding: 0.2rem 0;
-    color: #425579;
+    color: var(--accent);
+    font-weight: 500;
     cursor: pointer;
     list-style: none;
     box-shadow: none;
@@ -104,8 +108,9 @@
     grid-row: 2;
     min-width: 0;
     margin: 0.35rem 0;
-    padding: 0.6rem 0.85rem;
-    border-left: 2px solid var(--border);
+    padding: 1rem 1.25rem;
+    background: var(--tint);
+    border-left: 3px solid var(--accent);
     font-size: 1rem;
     line-height: 1.55;
 }
@@ -120,15 +125,27 @@
     margin: 0;
 }
 
-.paper-panel pre code {
-    white-space: pre-wrap;
-    overflow-wrap: anywhere;
-}
-
 .paper-actions details::details-content {
     display: contents;
 }
 
 .paper-actions details:not([open]) > .paper-panel {
     display: none;
+}
+
+.paper-group h2 { margin-bottom: 0.95rem; }
+.paper-panel p { max-width: 78ch; }
+.paper-panel pre code {
+    display: block;
+    padding: 0;
+    background: transparent;
+    color: var(--text);
+    font-size: 0.875rem;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    word-break: normal;
+}
+@media (max-width: 30rem) {
+    .paper-actions { gap: 0 0.45rem; font-size: 0.85rem; }
+    .paper-panel { padding: 0.875rem; }
 }

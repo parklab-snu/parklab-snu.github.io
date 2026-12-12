@@ -1,0 +1,37 @@
+# Figure notes for the homepage. Keys are the filenames in Research → themeCards.
+figure_coexistence.png:
+  title: Competition among pathogens
+  alt: Pathogen pairs plotted by immunological niche difference and fitness difference. The shaded regions show where mutual invasion is not possible.
+  caption: Each point compares two pathogens. The white region shows where each can invade when rare.
+  finding: Mutual invasion alone does not guarantee coexistence.
+  doi: 10.1126/science.adq0072
+
+figure_collect.jpg:
+  title: Behavior and COVID-19
+  alt: Trajectories of mobility and daily reported deaths in U.S. states, alongside modeled trajectories of behavior and mortality.
+  caption: The left panel tracks mobility and deaths in US states. The other panels show model predictions.
+  finding: Changes in behavior can turn epidemic peaks into plateaus.
+  doi: 10.1073/pnas.2009911117
+
+figure_rsv.png:
+  title: RSV in Japan
+  alt: Heatmap of relative RSV case counts across Japanese prefectures from 2013 to 2019, showing a shift in the timing of seasonal outbreaks.
+  caption: Each row is one of Japan’s 47 prefectures.
+  finding: RSV peaks shifted earlier in the year.
+  doi: 10.1038/s41467-025-66184-y
+  featured: true
+  years: [2013, 2014, 2015, 2016, 2017, 2018, 2019]
+
+figure_sero.png:
+  title: Forecasting enterovirus D68
+  alt: Enterovirus D68 incidence predictions based on cases alone and on cases plus serology, compared with observations held out of the model fit.
+  caption: The red forecast uses case counts alone. The blue forecast adds antibody data. Triangles show observations held out of the analysis.
+  finding: Antibody data helped distinguish competing forecasts.
+  doi: 10.1016/S1473-3099(25)00349-4
+
+figure_transmission.png:
+  title: Delta and Omicron
+  alt: Between-household serial intervals for Delta and Omicron have similar distributions, both peaking around two to three days.
+  caption: The serial interval measures the time between symptom onset in a person and in someone they infect.
+  finding: Both variants had similar serial intervals between households.
+  doi: 10.1073/pnas.2221887120

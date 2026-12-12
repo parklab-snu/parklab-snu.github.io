@@ -1,23 +1,91 @@
-<section class="home-themes" aria-labelledby="home-themes-title">
-    <h2 id="home-themes-title">Research</h2>
-    {{ with .Params.homeIntro }}<p>{{ . }}</p>{{ end }}
-    <ul class="home-theme-grid" role="list">
-        {{ range .Fragments.Headings }}
-            {{ range .Headings }}
-            {{ $card := index $.Params.themeCards .ID }}
-            <li>
-                <a href="{{ $.RelPermalink }}#{{ .ID }}">
-                    {{ with $card.figure }}
-                        {{ with $.Resources.Get . }}
-                            {{ $thumb := .Fit "720x480 webp q90" }}
-                            <img src="{{ $thumb.RelPermalink }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" alt="" loading="lazy" decoding="async">
-                        {{ end }}
-                    {{ end }}
-                    <h3>{{ .Title | plainify }}</h3>
-                    {{ with $card.question }}<p>{{ . }}</p>{{ end }}
+{{- /* Use the same intro, headings, questions and images as the Research page. */ -}}
+{{ with .Params.homeIntro }}
+    {{ $sentences := split . ". " }}
+    {{ $lead := index $sentences 0 }}
+    <section class="intro" aria-label="About the lab">
+        <h1>{{ replace $lead " and " " <em>and</em> " 1 | safeHTML }}{{ if gt (len $sentences) 1 }}.{{ end }}</h1>
+        {{ with after 1 $sentences }}<p>{{ delimit . ". " }}</p>{{ end }}
+    </section>
+{{ end }}
+
+{{- $themes := slice -}}
+{{- $featured := 0 -}}
+{{- range .Fragments.Headings -}}
+    {{- range .Headings -}}
+        {{- $card := index $.Params.themeCards .ID -}}
+        {{- $notes := index site.Data.home_figures $card.figure -}}
+        {{- if $notes.featured }}{{ $featured = len $themes }}{{ end -}}
+        {{- $themes = $themes | append (dict
+            "title" (.Title | plainify)
+            "url" (printf "%s#%s" $.RelPermalink .ID)
+            "question" $card.question
+            "image" ($.Resources.Get $card.figure)
+            "notes" $notes
+        ) -}}
+    {{- end -}}
+{{- end -}}
+
+<section class="research" id="research" aria-labelledby="home-themes-title">
+    <div class="questions">
+        <div class="bar">
+            <h2 id="home-themes-title">{{ .Title }}</h2>
+            <a class="action" href="{{ .RelPermalink }}">All research</a>
+        </div>
+        <div id="questions">
+            {{ range $i, $theme := $themes }}
+            <div class="row" id="row-{{ $i }}">
+                <a class="question" href="{{ .url }}" id="q-{{ $i }}" aria-controls="fig-{{ $i }}">
+                    <span class="subj">{{ .title }}</span>
+                    <span class="ask">{{ .question }}</span>
+                    <span class="q-icon" aria-hidden="true"></span>
                 </a>
-            </li>
+            </div>
             {{ end }}
+        </div>
+    </div>
+    <div id="figures" aria-live="polite" aria-atomic="true">
+        {{ range $i, $theme := $themes }}
+        <article class="example{{ if .notes.years }} heat{{ end }}" id="fig-{{ $i }}" aria-labelledby="q-{{ $i }}"{{ if ne $featured $i }} hidden{{ end }}>
+            <div class="bar fig-bar">
+                <h3>{{ .notes.title }}</h3>
+                <a href="{{ .image.RelPermalink }}" class="action external expand" data-i="{{ $i }}">Full figure</a>
+            </div>
+            <figure>
+                <a href="{{ .image.RelPermalink }}" class="graph expand" data-i="{{ $i }}" aria-label="Enlarge {{ .notes.title }}">
+                    <span class="plot">
+                        <img id="img-{{ $i }}" src="{{ .image.RelPermalink }}" alt="{{ .notes.alt }}"
+                             width="{{ .image.Width }}" height="{{ .image.Height }}" decoding="async"{{ if ne $featured $i }} loading="lazy"{{ end }}>
+                    </span>
+                    {{ with .notes.years }}
+                    <span class="years" aria-hidden="true">{{ range . }}<span>{{ . }}</span>{{ end }}</span>
+                    {{ end }}
+                </a>
+                <figcaption>
+                    {{ .notes.caption }}
+                    {{ if .notes.years }}<span class="key">Relative cases <span>0</span><i></i>1</span>{{ end }}
+                </figcaption>
+            </figure>
+            <div class="finding">
+                <p>{{ .notes.finding }}</p>
+                <a class="action external" href="https://doi.org/{{ .notes.doi }}" rel="noopener noreferrer" target="_blank">Read the study</a>
+            </div>
+            <a class="theme-more" href="{{ .url }}">Explore this research</a>
+        </article>
         {{ end }}
-    </ul>
+    </div>
 </section>
+
+<dialog id="viewer" aria-labelledby="viewer-title" aria-describedby="view-caption">
+    <div class="view-head">
+        <h2 id="viewer-title"></h2>
+        <button id="resize-img" type="button">Zoom in</button>
+        <button id="close-fig" type="button" autofocus>Close <span aria-hidden="true">×</span></button>
+    </div>
+    <div class="view-img" tabindex="0"><img id="full" alt=""></div>
+    <div class="view-bottom">
+        <span id="view-caption"></span>
+        <a class="action external" id="fig-study" rel="noopener noreferrer" target="_blank">Read the study</a>
+    </div>
+</dialog>
+{{ $script := resources.Get "js/home-research.js" | minify | fingerprint }}
+<script defer src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}" crossorigin="anonymous"></script>

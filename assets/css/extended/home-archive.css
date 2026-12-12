@@ -1,0 +1,62 @@
+.home-archive {
+    display: grid;
+    grid-template-columns: minmax(0, 1.46fr) minmax(0, 1fr);
+    gap: 3.8rem;
+    margin-top: 2.85rem;
+}
+.home-archive article {
+    border-top: 1px solid var(--line);
+    padding-block: 1.525rem;
+}
+
+.paper p { font-size: 1.045rem; line-height: 1.55; }
+.paper a { font-weight: 500; white-space: nowrap; }
+
+/* Dates line up across the latest items and the complete News archive. */
+.news-item {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: 1.32rem;
+}
+.news-item time {
+    margin-top: 0.28rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.075em;
+    font-variant-numeric: tabular-nums;
+    color: var(--accent);
+}
+.news-item p { font-size: 1.061rem; line-height: 1.5; }
+.news-item a { text-decoration: underline; text-decoration-color: #83aaa4; }
+.news-item a:hover { text-decoration-color: currentColor; }
+.section-news h2 { margin-bottom: 0.75rem; }
+.section-news .news-item {
+    padding-block: 1.25rem;
+    border-top: 1px solid var(--line);
+    gap: 2rem;
+}
+.section-news .news-item p { max-width: 74ch; margin: 0; }
+
+@media (max-width: 67rem) {
+    .home-archive { gap: 2.6rem; }
+    .home-archive .news-item { grid-template-columns: 1fr; gap: 0.38rem; }
+    .home-archive time { margin-top: 0; }
+}
+@media (max-width: 57rem) {
+    .home-archive { gap: 1.9rem; grid-template-columns: minmax(0, 1.24fr) minmax(0, 1fr); }
+}
+@media (max-width: 47rem) {
+    .home-archive { display: block; margin-top: 2.5rem; }
+    .home-archive section + section { margin-top: 2.3rem; }
+    .home-archive article, .section-news .news-item { padding-block: 1.125rem; }
+    :is(.section-news, .home-archive) .news-item {
+        grid-template-columns: max-content minmax(0, 1fr);
+        gap: 0.9rem;
+    }
+    .news-item time { margin-top: 0.25rem; font-size: 0.775rem; }
+    .news-item p, .paper p { font-size: 1rem; }
+}
+@media (max-width: 24.2rem) {
+    :is(.section-news, .home-archive) .news-item { display: block; }
+    .news-item time { display: block; margin-bottom: 0.45rem; }
+}

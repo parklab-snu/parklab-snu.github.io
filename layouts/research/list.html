@@ -19,7 +19,7 @@
     const menu = document.querySelector('.research-sidebar details');
     const links = Array.from(menu.querySelectorAll('a[href^="#"]'));
     const headings = links.map(link => document.getElementById(decodeURIComponent(link.hash.slice(1))));
-    const narrow = window.matchMedia('(max-width: 46rem)');
+    const narrow = window.matchMedia('(max-width: 47rem)');
 
     function setMenuLayout() {
         menu.open = !narrow.matches;

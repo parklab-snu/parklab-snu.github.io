@@ -1,13 +1,15 @@
 {{ with .entries }}
-<section class="home-archive" aria-labelledby="{{ $.heading | anchorize }}">
-    <div class="home-archive-heading">
+<section aria-labelledby="{{ $.heading | anchorize }}">
+    <div class="bar">
         <h2 id="{{ $.heading | anchorize }}">{{ $.heading }}</h2>
-        <a href="{{ $.page.RelPermalink }}">All {{ $.page.Title | lower }}</a>
+        <a class="action" href="{{ $.page.RelPermalink }}">All {{ $.page.Title | lower }}</a>
     </div>
-    <ul role="list">
-        {{ range . }}
-        <li>{{ . | safeHTML }}</li>
+    {{ range . }}
+        {{ if $.news }}
+            {{ . | safeHTML }}
+        {{ else }}
+            <article class="paper"><p>{{ . | safeHTML }}</p></article>
         {{ end }}
-    </ul>
+    {{ end }}
 </section>
 {{ end }}

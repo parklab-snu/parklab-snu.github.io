@@ -1,25 +1,93 @@
-<section class="home-empirical" aria-labelledby="empirical-systems">
-    <h2 id="empirical-systems">Empirical systems</h2>
-    <p>Applying theory to empirical systems lets us test our predictions and helps us understand patterns in the data. These applications can also inspire new theory. The map shows some of the systems we’ve explored so far. If you work on a system where these ideas might be useful, we’d love to hear from you.</p>
-    {{- $map := resources.Get "maps/empirical-systems.html" | fingerprint }}
-    <iframe id="empirical-map" src="{{ $map.RelPermalink }}" title="Study locations and observation periods" loading="lazy"></iframe>
-    <script>
-        (() => {
-            const frame = document.getElementById('empirical-map');
-            let observer;
-            function fitMap() {
-                observer?.disconnect();
-                const content = frame.contentDocument?.querySelector('main');
-                if (!content) return;
-                const resize = () => {
-                    frame.style.height = Math.ceil(content.getBoundingClientRect().height) + 'px';
-                };
-                resize();
-                observer = new ResizeObserver(resize);
-                observer.observe(content, { box: 'border-box' });
-            }
-            frame.addEventListener('load', fitMap);
-            fitMap();
-        })();
-    </script>
+{{- $records := resources.Get "maps/empirical-systems.json" | transform.Unmarshal -}}
+{{- $land := resources.Get "maps/land.svg" -}}
+{{- $script := resources.Get "js/empirical-map.js" | minify | fingerprint -}}
+<section id="empirical-systems" aria-labelledby="e-title">
+    <div class="map-title">
+        <h2 id="e-title">Empirical systems</h2>
+        <p>Applying theory to empirical systems lets us test our predictions and helps us understand patterns in the data. These applications can also inspire new theory. The map shows some of the systems we’ve explored so far. If you work on a system where these ideas might be useful, we’d love to hear from you.</p>
+    </div>
+    <noscript>
+        <p>Enable JavaScript to explore study locations and dates on the map.</p>
+        <ul>
+            {{ range $records.studies }}
+            <li><a href="https://doi.org/{{ .doi }}">{{ .topic }}</a></li>
+            {{ end }}
+        </ul>
+    </noscript>
+    <div id="empirical-map" hidden>
+        <div id="filters">
+            <div id="system-picker">
+                <button id="system-button" type="button" aria-controls="system-popover" aria-expanded="false">
+                    <span id="system-name">All systems</span>
+                </button>
+                <div id="system-popover" hidden>
+                    <label id="finder">
+                        <input type="search" id="system-search" autocomplete="off" placeholder="Find a system" aria-label="Find a system">
+                    </label>
+                    <div id="system-options" role="group" aria-label="Choose an empirical system"></div>
+                    <p id="no-systems" hidden role="status">No matching systems</p>
+                </div>
+            </div>
+            <label class="map-search">
+                <svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="6.25"/><path d="m13 13 5 5"/></svg>
+                <input type="search" id="keywords" aria-label="Search studies by topic or location" placeholder="Topic or location" autocomplete="off">
+            </label>
+        </div>
+        <div id="atlas">
+            <svg id="map" viewBox="0 0 1000 360" role="group" tabindex="0" aria-label="Study locations. Select a point for papers. Use plus and minus to zoom, arrow keys to pan and Home to reset.">
+                <defs>{{ $land.Content | safeHTML }}</defs>
+                <g id="camera">
+                    <g id="basemap" aria-hidden="true">
+                        <use href="#land" x="-430.5556"/>
+                        <use href="#land" x="569.4444"/>
+                    </g>
+                    <g id="connections" aria-hidden="true"></g>
+                    <g id="locations"></g>
+                </g>
+            </svg>
+            <div id="magnify" role="group" aria-label="Map zoom">
+                <button type="button" id="home-view" title="Reset zoom" aria-label="Reset zoom" hidden>
+                    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"/></svg>
+                </button>
+                <button type="button" id="zoom-in" aria-label="Zoom in" title="Zoom in">
+                    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14"/></svg>
+                </button>
+                <button type="button" id="zoom-out" aria-label="Zoom out" title="Zoom out">
+                    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14"/></svg>
+                </button>
+            </div>
+            <div id="tip" hidden></div>
+            <div id="empty" hidden>
+                <p>No studies match these filters.</p>
+                <button type="button" id="clear-all">Show all studies</button>
+            </div>
+        </div>
+        <div class="map-footer">
+            <p>Lines connect locations in the same study. <span id="period-key" hidden>The teal bar shows the selected study period.</span></p>
+            <div class="counts">
+                <span id="counts" role="status"></span>
+                <button id="clear" type="button" hidden>Reset filters</button>
+            </div>
+        </div>
+        <div id="observation" role="group" aria-label="Study period filter">
+            <div id="slider">
+                <div id="rail"></div>
+                <div id="selection"></div>
+                <div id="intervals"></div>
+                <button id="from" class="handle" type="button" role="slider" aria-label="Start of time window"></button>
+                <button id="to" class="handle" type="button" role="slider" aria-label="End of time window"></button>
+            </div>
+            <div id="dates">
+                <output id="window-years"></output>
+                <button id="time-reset" type="button" hidden>All years</button>
+            </div>
+        </div>
+        <div id="selection-card" aria-live="polite"></div>
+        <details id="study-list" hidden>
+            <summary id="study-summary"></summary>
+            <div id="studies"></div>
+        </details>
+    </div>
+    <script id="records" type="application/json">{{ $records }}</script>
+    <script defer src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}" crossorigin="anonymous"></script>
 </section>

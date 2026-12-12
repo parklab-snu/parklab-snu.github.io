@@ -5,29 +5,31 @@
 {{- partial "home_research_themes.html" . }}
 {{- end }}
 {{- partial "home_empirical_systems.html" . }}
+<div class="home-archive">
 {{- with site.GetPage "/papers" }}
 {{- partial "home_recent_papers.html" . }}
 {{- end }}
 {{- with site.GetPage "/news" }}
-{{- $news := findRE `(?s)<p>\s*<strong>[0-9]{4}\.[0-9]{2}</strong>.*?</p>` .Content 4 }}
-{{- partial "home_archive_list.html" (dict "page" . "heading" .Title "entries" $news) }}
+{{- $news := findRE `(?s)<article class="news-item">.*?</article>` (partial "news_content.html" .) 4 }}
+{{- partial "home_archive_list.html" (dict "page" . "heading" .Title "entries" $news "news" true) }}
 {{- end }}
+</div>
 {{- else }} {{/* if not profileMode */}}
 
-{{- if not .IsHome | and .Title }}
+{{- if eq .Kind "term" }}
 <header class="page-header">
   {{- partial "breadcrumbs.html" . }}
   <h1>
-    {{- if (eq .Kind `term`) }}
     <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" stroke-width="2" fill="currentColor" class="bi bi-tag" viewBox="0 0 16 14"> <path d="M6 4.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0zm-1 0a.5.5 0 1 0-1 0 .5.5 0 0 0 1 0z"/> <path d="M2 1h4.586a1 1 0 0 1 .707.293l7 7a1 1 0 0 1 0 1.414l-4.586 4.586a1 1 0 0 1-1.414 0l-7-7A1 1 0 0 1 1 6.586V2a1 1 0 0 1 1-1zm0 5.586 7 7L13.586 9l-7-7H2v4.586z"/> </svg>&nbsp; {{ .Title }}
-    {{- end}}
   </h1>
 </header>
 {{- end }}
 
 {{- if .Content }}
-<div class="post-content">
-  {{- if not (.Param "disableAnchoredHeadings") }}
+<div class="post-content text-page section-{{ .Section }}">
+  {{- if eq .Section "news" }}
+    {{ partial "news_content.html" . }}
+  {{- else if not (.Param "disableAnchoredHeadings") }}
   {{- partial "anchored_headings.html" .Content -}}
   {{- else }}{{ .Content }}{{ end }}
 </div>
